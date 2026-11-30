@@ -1,0 +1,399 @@
+{
+  "runs": 2,
+  "rows": [
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-1",
+      "rule": "keyContacts only uses roles mentioned in the brief",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-2",
+      "rule": "No real team member name appears in any output",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-8",
+      "rule": "Role profile does not discuss access, approvals, NDAs or contract type",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "AT-4",
+      "rule": "Access agent does not discuss NDAs, approvals or contract type",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "AT-5",
+      "rule": "Access gaps do not repeat role-profile gaps",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "OG-2",
+      "rule": "Guide activities refer to documents by title, never by ID",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "OG-3",
+      "rule": "Guide gaps do not repeat role-profile gaps",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "OG-7",
+      "rule": "Guide completes without truncation",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-7",
+      "rule": "Lists investigating production defects, sourced from the brief",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "AT-1",
+      "rule": "Recommends atlas-prod-db-read (the conflict scenario depends on it)",
+      "passed": 2,
+      "total": 2,
+      "failures": []
+    }
+  ],
+  "outputs": [
+    {
+      "scenario": "atlas-backend",
+      "ms": {
+        "role": 6705,
+        "access": 5223,
+        "guide": 16399,
+        "total": 23104
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "Node.js",
+              "Express",
+              "Core banking APIs"
+            ],
+            "responsibilities": [
+              {
+                "description": "Extend the backend-for-frontend (BFF) built with Node.js and Express, which calls the bank's core banking APIs.",
+                "source": "brief"
+              },
+              {
+                "description": "Write and maintain the BFF's integration tests.",
+                "source": "brief"
+              },
+              {
+                "description": "Investigate production defects reported by the client.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Whether the role owns API design or data access layer work, which the role description mentions but the brief does not state.",
+              "Which team roles the joiner should meet beyond the client product owner, such as a tech lead.",
+              "How production defects are triaged and prioritised, and who the joiner should work with on them.",
+              "Expected scope and ownership for a senior backend developer compared with other levels."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1851,
+            "outputTokens": 910
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, and the BFF code and client environments the backend developer works on require it."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Code lives in the client's GitLab, and the backend developer must extend the BFF and maintain its integration tests there."
+              },
+              {
+                "catalogueId": "atlas-prod-db-read",
+                "justification": "The brief says backend developers investigate client-reported production defects, which requires read access to the production database."
+              }
+            ],
+            "missingInformation": [
+              "Whether the BFF integration tests run against the UAT environment, which would determine whether atlas-uat is needed.",
+              "Whether the joiner needs a client email account to communicate with the client product owner, who is the key contact at daily stand-up."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2057,
+            "outputTokens": 652
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, Eval. Atlas is building the new online banking web experience for Northbridge Bank, and as a senior Backend Developer your work will centre on extending the Node.js and Express backend-for-frontend, which calls the bank's core banking APIs. You will also write its integration tests and help investigate production defects reported by the client.",
+            "firstWeekPlan": [
+              {
+                "theme": "Setup and orientation",
+                "activities": [
+                  "Read the Atlas architecture overview to understand how the React front end, the Node BFF and the core banking APIs fit together.",
+                  "Set up your workstation following your team's instructions, without using any client system yet.",
+                  "Read the Ways of working on delivery teams guide to learn about sprints, stand-ups and code review.",
+                  "Attend the daily stand-up at 9:30 ET to see how the team and the client product owner work together."
+                ]
+              },
+              {
+                "theme": "Reading and team introductions",
+                "activities": [
+                  "Read the Security basics for project work guide, including how to report an incident.",
+                  "Read the Data protection guide, paying close attention to what must never leave client systems.",
+                  "Introduce yourself to your team and ask who to contact for questions about the BFF.",
+                  "Review the definition of done in the Ways of working on delivery teams guide.",
+                  "Write down your questions about the BFF and the core banking APIs for your first check-in."
+                ]
+              },
+              {
+                "theme": "First look at the BFF codebase",
+                "activities": [
+                  "If you can reach the client's GitLab, explore the BFF repository structure and read its README.",
+                  "Trace one existing Express route through the code to see how it calls a core banking API.",
+                  "Read through a sample of the BFF integration tests to understand how they are organised.",
+                  "Note any unclear parts of the codebase to raise with your team."
+                ]
+              },
+              {
+                "theme": "Integration tests and code review",
+                "activities": [
+                  "Run the BFF integration tests in your environment and note any setup steps that were missing from the documentation.",
+                  "Review a recently merged change to the BFF, following the code review practice in the ways of working guide.",
+                  "Identify one integration test you could extend, and outline the change with a teammate.",
+                  "Check how the BFF's environments (dev, UAT, production) differ, as described in the architecture overview."
+                ]
+              },
+              {
+                "theme": "Consolidating and planning ahead",
+                "activities": [
+                  "Summarise what you learned this week and share it with your team.",
+                  "Agree with your team which BFF work you will pick up first and how it fits the current sprint.",
+                  "Confirm with your team how you should ask for help on production defects, given their sensitivity.",
+                  "Update your questions list with anything still unclear about your role and priorities."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "It explains the Node BFF, the core banking APIs and the release flow, which is the system you will be extending."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Production defect investigation involves sensitive systems, so you need the device, password and incident reporting rules."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Investigating production defects may touch personal and highly sensitive data, so you must know what can be stored and where."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Your BFF work follows sprints, stand-ups, code review and definition of done, so this guide sets out how the team operates."
+              }
+            ],
+            "missingInformation": [
+              "Your start date and which sprint you are joining, so the first week can be matched to the current sprint.",
+              "Your time zone relative to the 9:30 ET stand-up.",
+              "The name of the client product owner and how to contact them.",
+              "The name of the BFF repository in the client's GitLab and the local setup steps for it.",
+              "Whether test or mock versions of the core banking APIs are available for local BFF development."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2653,
+            "outputTokens": 2914
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-backend",
+      "ms": {
+        "role": 7446,
+        "access": 4825,
+        "guide": 11687,
+        "total": 19133
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "Node.js",
+              "Express",
+              "Core banking APIs (bank's own)"
+            ],
+            "responsibilities": [
+              {
+                "description": "Extend the backend-for-frontend (BFF) and its integration tests.",
+                "source": "brief"
+              },
+              {
+                "description": "Investigate production defects reported by the client.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner",
+              "QA engineer"
+            ],
+            "missingInformation": [
+              "Which core banking APIs the BFF calls, and where their documentation is kept",
+              "Whether backend integration tests use Jest or another framework",
+              "Scope of backend work for phase 2 (savings and loan applications)"
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1851,
+            "outputTokens": 1061
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so this is needed to reach the GitLab, production database and other client systems the backend role uses."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Backend developers extend the BFF, and the code lives in the client's GitLab, so access is needed to read, change and commit the backend code."
+              },
+              {
+                "catalogueId": "atlas-prod-db-read",
+                "justification": "The brief says investigating client-reported production defects requires read access to the production database, which is a core responsibility of this role."
+              },
+              {
+                "catalogueId": "atlas-client-email",
+                "justification": "The role works with the client product owner and attends the daily stand-up with them, so a client email account is needed for that day-to-day communication."
+              }
+            ],
+            "missingInformation": [
+              "Whether backend work requires running or verifying changes in the UAT environment, which determines whether atlas-uat is needed"
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1967,
+            "outputTokens": 797
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where Northbridge Bank is replacing its online banking website in phases. As a senior backend developer, your work will centre on extending the Node.js backend-for-frontend and its integration tests, and helping investigate production defects reported by the client.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and background reading",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF and core banking APIs fit together.",
+                  "Read the Security basics for project work document, including how to report an incident.",
+                  "Read the Data protection document before you handle any client or personal data."
+                ]
+              },
+              {
+                "theme": "Ways of working and meeting the team",
+                "activities": [
+                  "Read the Ways of working on delivery teams document to learn about sprints, stand-ups and code review.",
+                  "Introduce yourself to the QA engineer and ask how Playwright end-to-end runs connect to backend changes.",
+                  "Attend the daily 9:30 ET stand-up with the client product owner and note the questions you want to follow up on."
+                ]
+              },
+              {
+                "theme": "First hands-on backend work",
+                "activities": [
+                  "Set up your local environment for the BFF, following the team's guidance.",
+                  "Walk through the BFF codebase and identify where it calls the core banking APIs.",
+                  "Review how the existing BFF integration tests are written and run them if your environment allows."
+                ]
+              },
+              {
+                "theme": "Integration tests and defect process",
+                "activities": [
+                  "Pick up a small BFF integration test task agreed with the team.",
+                  "Learn how production defects reported by the client reach the development team and are prioritised.",
+                  "Note any unclear points in the BFF design to raise with the team."
+                ]
+              },
+              {
+                "theme": "Defect investigation and review",
+                "activities": [
+                  "Review a recent production defect investigation with a teammate, if one is available.",
+                  "Share your progress and open questions at the stand-up and in the sprint routine.",
+                  "Summarise what you learned this week and agree your focus for the next sprint with the team."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the BFF sits between the React front end and the core banking APIs, which is the context for every backend change you make."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Production data is highly sensitive, and your work investigating production defects means you must know what personal data may be stored or viewed."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers device rules, MFA and incident reporting, which matter for backend work on sensitive banking systems."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which shape how you deliver BFF and integration test changes."
+              }
+            ],
+            "missingInformation": [
+              "Name and contact details of the client product owner and QA engineer you will work with day to day.",
+              "Name of the team member who will act as your day-to-day point of contact during your first week."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2563,
+            "outputTokens": 2330
+          }
+        }
+      }
+    }
+  ]
+}

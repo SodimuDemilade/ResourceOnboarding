@@ -1,0 +1,1573 @@
+{
+  "runs": 10,
+  "rows": [
+    {
+      "scenario": "atlas-frontend",
+      "id": "RA-1",
+      "rule": "keyContacts only uses roles mentioned in the brief",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "RA-2",
+      "rule": "No real team member name appears in any output",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "RA-8",
+      "rule": "Role profile does not discuss access, approvals, NDAs or contract type",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "AT-4",
+      "rule": "Access agent does not discuss NDAs, approvals or contract type",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "AT-5",
+      "rule": "Access gaps do not repeat role-profile gaps",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "OG-2",
+      "rule": "Guide activities refer to documents by title, never by ID",
+      "passed": 8,
+      "total": 10,
+      "failures": [
+        "ID in: \"Read the ways-of-working guide for delivery teams, covering sprints, stand-ups, definition of done and code review.\"",
+        "ID in: \"Read the ways-of-working guide covering sprints, stand-ups, definition of done and code review\""
+      ]
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "OG-3",
+      "rule": "Guide gaps do not repeat role-profile gaps",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "OG-7",
+      "rule": "Guide completes without truncation",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "AT-2",
+      "rule": "Does NOT recommend atlas-prod-db-read",
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    }
+  ],
+  "outputs": [
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4990,
+        "access": 4277,
+        "guide": 10835,
+        "total": 15825
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Bank's own design system (Storybook)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the screens they build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not say which payment and account screens this role owns in Phase 1, or whether frontend work on savings and loan applications is in scope for this role."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 899
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so this role needs it to reach client systems for building and testing payment and account screens."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Project code lives in the client's GitLab, so this frontend developer needs access to the Atlas repositories to write and commit React and TypeScript screens and tests."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether this role runs Playwright end-to-end tests against the UAT environment or whether UAT runs are limited to QA engineers, so UAT access is not recommended."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1974,
+            "outputTokens": 761
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank. As a senior Frontend Developer, you will focus on building React and TypeScript interfaces against the bank's design system, with Phase 1 account overview and payments as the first priority. This first week is mostly about getting oriented, and you will start hands-on work from day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Project Atlas brief to understand the client, the phases and the goal of Phase 1.",
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF and core banking APIs fit together.",
+                  "Read the ways of working guide to learn the sprint cadence, stand-ups, code review and definition of done.",
+                  "Introduce yourself to the team and ask who to go to for questions about the front end."
+                ]
+              },
+              {
+                "theme": "Security and data handling",
+                "activities": [
+                  "Read the security basics guide and set up your own device and account security as it describes.",
+                  "Read the data protection guide, paying close attention to what counts as personal data and where it may be stored.",
+                  "Note any questions about the design system, Storybook or the Phase 1 screens to raise with your team lead."
+                ]
+              },
+              {
+                "theme": "Design system and codebase exploration",
+                "activities": [
+                  "Explore the existing component patterns and documentation for the bank's design system.",
+                  "Review how Redux Toolkit state and TypeScript types are organised in the project's existing code, if you can access it.",
+                  "Map out which Phase 1 account and payment screens your team expects you to start with."
+                ]
+              },
+              {
+                "theme": "First hands-on frontend work",
+                "activities": [
+                  "Pick up your first small frontend task agreed with your team lead, building or adjusting a component against the design system.",
+                  "Write Jest and React Testing Library tests for the component you work on.",
+                  "Ask a team member to review your changes through the usual code review process."
+                ]
+              },
+              {
+                "theme": "Build and test on Phase 1 screens",
+                "activities": [
+                  "Continue building an account or payment screen against the design system, following the definition of done.",
+                  "Add component tests and check how your work fits into the Playwright end-to-end suite with the QA engineers.",
+                  "Attend the daily stand-up and share progress and blockers with the team."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains the sprint cadence, stand-ups, code review and definition of done that you will follow as a frontend developer on this team."
+              },
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end you build connects to the Node BFF and core banking APIs, which shapes how you design your screens."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Payment and account screens display personal and financial data, so you need to know what counts as personal data and where it may be handled."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers device rules, MFA and phishing reporting, which matter for a developer working on a sensitive online banking product."
+              }
+            ],
+            "missingInformation": [
+              "The names and roles of the team members you will work with day to day are not provided.",
+              "The sprint calendar and the date of the first sprint planning session are not provided.",
+              "Whether a buddy or onboarding contact has been assigned for your first weeks is not provided."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2570,
+            "outputTokens": 1988
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 5469,
+        "access": 3546,
+        "guide": 14470,
+        "total": 19939
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Bank design system (Storybook)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component tests and end-to-end tests for the screens they build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Which payment and account screens this joiner is assigned to, and in which sprints",
+              "What the senior seniority level means for this role's ownership, such as design decisions or mentoring",
+              "Whether this joiner owns end-to-end tests alongside the QA engineers' Playwright suite, or only writes tests for their own screens"
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 919
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the frontend developer needs it to reach GitLab, UAT and other client systems."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the developer needs repository access to build payment and account screens and commit component and end-to-end tests."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "The developer writes end-to-end tests for the screens they build, which need to run against the UAT environment; QA owns the wider UAT test runs."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2032,
+            "outputTokens": 683
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank (fictional). Your role as a senior Frontend Developer centres on building payment and account screens with React, TypeScript and the bank's design system, and writing component and end-to-end tests for them. This first week is about getting oriented, meeting the team and starting hands-on work from day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture document to see how the React front end, Node BFF and environments fit together.",
+                  "Read the Security basics document, including device rules and how to report an incident.",
+                  "Read the Data protection document to understand what counts as personal data in this project.",
+                  "Join the 9:30 ET daily stand-up with the client product owner to hear how the team works, if your schedule allows."
+                ]
+              },
+              {
+                "theme": "Ways of working and meeting people",
+                "activities": [
+                  "Read the Ways of working document covering sprints, stand-ups, definition of done and code review.",
+                  "Review the Phase 1 scope in the project brief: account overview and payments.",
+                  "Ask your team how they prefer to be contacted and how to get help when you are stuck.",
+                  "Write down your questions about payment and account screens for your first check-in."
+                ]
+              },
+              {
+                "theme": "Hands-on exploration",
+                "activities": [
+                  "Explore components in the bank's design system in Storybook, if you have it set up.",
+                  "Map the front end parts described in the Atlas architecture document to the code you will work in.",
+                  "Note which design system components are used most often in payment and account screens.",
+                  "Agree with your team which screen or area you will start with."
+                ]
+              },
+              {
+                "theme": "Component and test work",
+                "activities": [
+                  "Write a component test with Jest and React Testing Library for a small existing component.",
+                  "Read existing Playwright end-to-end tests to understand their structure before adding any.",
+                  "Check the test coverage expected by the definition of done in the Ways of working document.",
+                  "Discuss with your team whether you will write end-to-end tests for your own screens."
+                ]
+              },
+              {
+                "theme": "Building and reviewing",
+                "activities": [
+                  "Build a small part of an account or payment screen against the design system, once your task is agreed.",
+                  "Open a code review request for your work following the team's code review practice.",
+                  "Summarise what you learned this week and list open questions for your team.",
+                  "Plan your next steps for the first sprint with your team."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end, Node BFF, core banking APIs and environments connect, which is the context for every screen you will build."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which you will follow daily as a senior frontend developer on this team."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Payment and account screens show sensitive customer data, so you need to know what personal data is and where it may be stored."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Production data is highly sensitive, and you need to know the device rules, MFA and how to report incidents when working on banking screens."
+              }
+            ],
+            "missingInformation": [
+              "The name and role of the person who will be your day-to-day point of contact on the team.",
+              "The current sprint number and sprint goal, so you can understand where the team is in its two-week cycle.",
+              "Your working time zone relative to the 9:30 ET daily stand-up, so the team can plan around it."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2628,
+            "outputTokens": 2907
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4140,
+        "access": 5903,
+        "guide": 10521,
+        "total": 14661
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the screens they build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Which Phase 1 account overview and payment screens this joiner is assigned to.",
+              "What ownership a senior Frontend Developer carries beyond the brief's screen and test work, such as leading components or reviewing others' code."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 842
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the developer needs it to reach the client GitLab and UAT for building and testing payment and account screens."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the developer needs the Atlas repositories to write and commit React/TypeScript components and their tests."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "Writing end-to-end tests for the screens they build means running them against the UAT environment. Frontend work does not need the production database."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 2,
+          "usage": {
+            "inputTokens": 4340,
+            "outputTokens": 1200
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where you'll help Northbridge Bank replace its customer-facing online banking website. As a senior Frontend Developer, your work will centre on building account overview and payment screens with React, TypeScript and the bank's design system, along with their component and end-to-end tests.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Ways of working on delivery teams document to learn sprints, stand-ups, definition of done and code review.",
+                  "Read the Security basics for project work document, including device rules and how to report incidents.",
+                  "Note the daily stand-up at 9:30 ET with the client product owner and ask how you will join it."
+                ]
+              },
+              {
+                "theme": "Architecture and data handling",
+                "activities": [
+                  "Read the Atlas architecture overview to understand the React front end, Node BFF, core banking APIs and release flow.",
+                  "Read the Handling client and personal data document, paying close attention to what never leaves client systems.",
+                  "Write down questions about the Phase 1 screens and the design system to raise with your team."
+                ]
+              },
+              {
+                "theme": "Getting started with the codebase and design system",
+                "activities": [
+                  "Explore the bank's design system components in Storybook to see how existing screens are built.",
+                  "Review the Atlas architecture overview's section on environments (dev, UAT, production) and what each is used for.",
+                  "Start a list of the React 18, TypeScript, Redux Toolkit and testing tools you will use day to day."
+                ]
+              },
+              {
+                "theme": "Building and testing screens",
+                "activities": [
+                  "Pick up a screen task agreed with your team and review its requirements against the brief.",
+                  "Build the screen using design system components, following the team's code review practice.",
+                  "Write React Testing Library component tests for the screen you are building."
+                ]
+              },
+              {
+                "theme": "Testing and review",
+                "activities": [
+                  "Add or extend Jest tests for the work you started, aiming to meet the team's definition of done.",
+                  "Write or extend a Playwright end-to-end test for a payment or account flow you have built.",
+                  "Raise your work for code review and ask for help from the team on anything unclear."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which you will follow every day as a Frontend Developer on this team."
+              },
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end connects to the Node BFF and core banking APIs, which you need to build payment and account screens correctly."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Sets out what counts as personal data and where it may be stored, which matters when you handle account and payment data in screens and tests."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers device rules, MFA and incident reporting, which apply to the client systems you will work in as a Frontend Developer."
+              }
+            ],
+            "missingInformation": [
+              "Named team members or a buddy who can answer your questions during the first week.",
+              "Current sprint backlog or ticket list, so that tasks from day 3 onward can be made specific."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2596,
+            "outputTokens": 2014
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4039,
+        "access": 4274,
+        "guide": 14023,
+        "total": 18062
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Bank design system (Storybook)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the screens you build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not say whether frontend developers will also build savings and loan application screens in phase 2.",
+              "The brief does not describe what is expected of a senior frontend developer beyond the listed screen and testing work."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 828
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the frontend developer needs it to reach GitLab and any client environment they work in."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the frontend developer needs access to commit the payment and account screens and their component and end-to-end tests."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether frontend developers need access to the UAT environment to run their Playwright end-to-end tests, or whether QA alone runs them there.",
+              "The brief does not say whether frontend developers need a client email account for communication with the client product owner, beyond the daily stand-up."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1995,
+            "outputTokens": 779
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank. As a senior Frontend Developer, you will build payment and account screens with React, TypeScript and the bank's design system, and write component and end-to-end tests for them. The first week starts with orientation and setup, then moves into hands-on screen work from day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Welcome and project orientation",
+                "activities": [
+                  "Read the Atlas project brief to understand the phased delivery and the Phase 1 scope.",
+                  "Read the Security basics for project work document, covering passwords, MFA, device rules and incident reporting.",
+                  "Read the Data protection document to learn what counts as personal data and where it may be stored."
+                ]
+              },
+              {
+                "theme": "Architecture and team context",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF and core banking APIs fit together.",
+                  "Read the Ways of working document for sprints, stand-ups, definition of done and code review.",
+                  "Ask for an introduction to the client product owner, your key contact for this role."
+                ]
+              },
+              {
+                "theme": "Front-end setup and design system",
+                "activities": [
+                  "Set up your local React 18 and TypeScript development environment, and ask your team for any tooling guidance you need.",
+                  "Explore the bank's design system in Storybook to see the components you will build screens with.",
+                  "Review existing payment and account screens and their Jest and React Testing Library tests.",
+                  "Join the 9:30 ET daily stand-up with the client product owner if you have been invited."
+                ]
+              },
+              {
+                "theme": "First screen work and tests",
+                "activities": [
+                  "Pick up a small account or payment screen task from the current sprint with your team.",
+                  "Build the screen against the design system using React, TypeScript and Redux Toolkit.",
+                  "Write component tests with Jest and React Testing Library for the screen you build."
+                ]
+              },
+              {
+                "theme": "End-to-end tests and review",
+                "activities": [
+                  "Write or extend a Playwright end-to-end test that covers your screen.",
+                  "Check your work against the definition of done described in the Ways of working document.",
+                  "Request a code review from your team and note any open questions for your next check-in."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end you build fits with the Node BFF and core banking APIs in each environment."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which shape how you deliver screens and tests."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Payment and account screens handle sensitive customer data, so you need to know what must never leave client systems."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers the device, password and MFA rules and incident reporting that apply to all project work on client systems."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say which phase 1 screens or tasks are assigned to you.",
+              "Names and roles of the team members you will work with are not provided.",
+              "The joiner record has a malformed name attribute, so the name was read as Eval Joiner; please confirm the name."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2591,
+            "outputTokens": 3005
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 5483,
+        "access": 3901,
+        "guide": 24419,
+        "total": 29902
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Bank's own design system (Storybook)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component tests and end-to-end tests for the screens built.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Which specific payment or account screens this joiner will own in Phase 1.",
+              "Expected scope and ownership for a senior frontend developer, beyond the brief's general frontend tasks."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 864
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems, including the GitLab and any UAT environment, are only reachable over the client VPN, so this is required to do the frontend work."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Frontend code lives in the client's GitLab, and the role builds screens and component and end-to-end tests that must be committed there."
+              }
+            ],
+            "missingInformation": [
+              "Whether frontend developers need to run Playwright end-to-end tests against the UAT environment, or only locally or in dev; the brief assigns UAT test runs to QA engineers."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1989,
+            "outputTokens": 661
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where we are replacing the online banking website for Northbridge Bank in phases, starting with account overview and payments. As a senior Frontend Developer, you will focus on building payment and account screens in React and TypeScript against the bank's design system, and writing component and end-to-end tests for them.",
+            "firstWeekPlan": [
+              {
+                "theme": "Welcome and reading the project basics",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF and core banking APIs fit together.",
+                  "Read the Ways of working on delivery teams document to learn about sprints, stand-ups and code review.",
+                  "Ask your team for an introduction to the people you will work with day to day.",
+                  "Write down questions about Phase 1 payment and account screens to raise with your team."
+                ]
+              },
+              {
+                "theme": "Security, data and preparing questions",
+                "activities": [
+                  "Read the Security basics for project work document, including how to report an incident.",
+                  "Read the Data protection document to learn what counts as personal data and where it may be stored.",
+                  "Review the technology list in the project brief and note any tools you want to refresh before starting.",
+                  "Confirm with your team which tools and setup steps you should complete before you start hands-on work."
+                ]
+              },
+              {
+                "theme": "Local setup and first look at the codebase",
+                "activities": [
+                  "Set up Node.js, TypeScript and your editor on your own machine using the steps your team gives you.",
+                  "Work through the Ways of working document's section on how to ask for help, and note who you will ask.",
+                  "Look at the design system's components and their documentation with your team.",
+                  "Agree with your team which screen or component you will start with."
+                ]
+              },
+              {
+                "theme": "First hands-on component work",
+                "activities": [
+                  "Read an existing component test written with Jest and React Testing Library to see the team's conventions.",
+                  "Write or extend one component test for an existing screen element with your team's guidance.",
+                  "Review how the team structures Redux Toolkit state for account and payment screens.",
+                  "Note any questions about the design system to raise at the daily stand-up with the client product owner."
+                ]
+              },
+              {
+                "theme": "Delivery rhythm and first contribution",
+                "activities": [
+                  "Attend the daily stand-up with the client product owner and note what is expected of your team.",
+                  "Look at how an end-to-end Playwright test is structured and what it covers.",
+                  "Submit your first change for code review and follow the team's definition of done.",
+                  "Hold a short review with your team to reflect on the week and plan your next sprint work."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end you will build sits alongside the Node BFF and core banking APIs."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which you will follow daily as a senior frontend developer."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers device, password and MFA rules and how to report incidents, important when working on banking screens."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Explains handling of personal and client data, which matters when building payment and account screens."
+              }
+            ],
+            "missingInformation": [
+              "Who your day-to-day contact on the team will be, and their contact details.",
+              "Your working location and time zone, since the daily stand-up is at 9:30 ET.",
+              "The dates of the current sprint and the Phase 1 timeline, so the plan can be aligned with sprint milestones.",
+              "The location of the design system's Storybook documentation and the tools your team uses for day-to-day work."
+            ]
+          },
+          "attempts": 2,
+          "usage": {
+            "inputTokens": 6369,
+            "outputTokens": 4029
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4673,
+        "access": 4572,
+        "guide": 11433,
+        "total": 16106
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the screens you build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not say which payment and account screens this joiner will own first or what the first deliverable is.",
+              "The brief does not describe what senior-level ownership is expected, such as design system decisions, technical leadership or mentoring."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 873
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so it is required to reach any client system the frontend work depends on."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the Frontend Developer needs it to write and commit the payment and account screens and their tests."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say which environment the Playwright end-to-end tests run against. If they run against UAT, UAT access would also be needed."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1999,
+            "outputTokens": 813
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where we are building the new online banking web experience for Northbridge Bank. As a senior Frontend Developer, you will focus on building payment and account screens with React, TypeScript and the bank's design system, and writing component and end-to-end tests for them.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, the Node BFF and the core banking APIs fit together.",
+                  "Read the project brief so you know the phases, the technology stack and the Phase 1 goal of account overview and payments.",
+                  "Read the security basics for project work and note how to report an incident."
+                ]
+              },
+              {
+                "theme": "Data handling and team rhythm",
+                "activities": [
+                  "Read the document on handling client and personal data, focusing on what counts as personal data and what must never leave client systems.",
+                  "Read the ways-of-working guide for delivery teams, covering sprints, stand-ups, definition of done and code review.",
+                  "Ask how to be introduced to the client product owner, who runs the daily stand-up at 9:30 ET."
+                ]
+              },
+              {
+                "theme": "Design system and existing code",
+                "activities": [
+                  "Explore the bank's design system components in Storybook, focusing on those used for payment and account screens.",
+                  "Review how the React 18 and TypeScript code is structured in the front end, including Redux Toolkit state handling.",
+                  "Note any questions about the design system for the team."
+                ]
+              },
+              {
+                "theme": "Testing approach",
+                "activities": [
+                  "Review how Jest and React Testing Library are used for component tests in the codebase.",
+                  "Write or extend one component test for an existing screen component using Jest and React Testing Library.",
+                  "Review how Playwright end-to-end tests are structured so you understand what they cover."
+                ]
+              },
+              {
+                "theme": "Planning your first deliverable",
+                "activities": [
+                  "Attend the daily stand-up at 9:30 ET to see how the team reports progress.",
+                  "Confirm with the team which payment or account screen you will start with and what your first deliverable is.",
+                  "Prepare a short list of questions about the first sprint to raise at the next planning session."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end you will build connects to the Node BFF and the core banking APIs, which shapes the screens you build."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers device rules, phishing and incident reporting, which apply to your daily work on a banking web application."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Explains what personal data looks like in banking screens and what must never leave client systems, which affects how you handle test and sample data."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which you will use to deliver screens and tests with the team."
+              }
+            ],
+            "missingInformation": [
+              "The name and contact of the line manager or onboarding buddy for this joiner are not provided.",
+              "The dates of the first sprint and its planning session are not provided, so the first-week plan cannot reference them."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2595,
+            "outputTokens": 2228
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4366,
+        "access": 4333,
+        "guide": 10885,
+        "total": 15251
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank's own design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the screens you build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not say which phase or specific payment and account screens this joiner will own.",
+              "The brief does not name a tech lead or other team roles the frontend developer should meet first.",
+              "The brief does not describe what is expected at senior level for this role, so scope and ownership cannot be confirmed."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 841
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so it is required to reach GitLab, UAT and other client systems for daily frontend work."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Frontend developers build payment and account screens and write component and end-to-end tests, and the code lives in the client's GitLab, so repository access is needed."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether this frontend developer must access the UAT environment to run end-to-end tests or verify screens, so UAT access is not recommended yet.",
+              "The brief does not say whether this role needs client email to communicate with the client product owner, so client email access is not recommended yet."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2024,
+            "outputTokens": 781
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank. As a Frontend Developer, you will focus on building payment and account screens with React and TypeScript against the bank's design system, along with their component and end-to-end tests. This first week is mainly about getting oriented, and hands-on building starts on day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to understand the React front end, Node BFF and core banking APIs",
+                  "Attend the daily stand-up at 9:30 ET with the client product owner to observe how the team works",
+                  "Note down questions about the stack and the phased delivery plan to raise with the team"
+                ]
+              },
+              {
+                "theme": "Ways of working and security",
+                "activities": [
+                  "Read the ways-of-working guide covering sprints, stand-ups, definition of done and code review",
+                  "Read the security basics guide on passwords, MFA, device rules and how to report incidents",
+                  "Read the data protection guide on what counts as personal data and where it may be stored"
+                ]
+              },
+              {
+                "theme": "Environment setup and first code",
+                "activities": [
+                  "Set up your local development tooling for the React 18 and TypeScript front end, following guidance from the team",
+                  "Attend the 9:30 ET stand-up and share your setup progress",
+                  "Explore the existing front-end code structure and the Redux Toolkit store setup"
+                ]
+              },
+              {
+                "theme": "Building screens and components",
+                "activities": [
+                  "Pick up a small, agreed component task for a payment or account screen",
+                  "Build the component against the bank's design system using Storybook",
+                  "Write React Testing Library and Jest tests for the component you build"
+                ]
+              },
+              {
+                "theme": "Testing and review",
+                "activities": [
+                  "Extend component tests and check they cover the behaviour agreed for the task",
+                  "Write or extend a Playwright end-to-end test for the screen you worked on",
+                  "Raise your work for code review and update the team at the 9:30 ET stand-up"
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end connects to the Node BFF and core banking APIs, which you will build against."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains the sprint cadence, stand-ups, definition of done and code review you will follow as a frontend developer."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers the device, MFA and incident reporting rules that apply to all project work on a banking client."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Frontend screens display account and payment data, so you need to know what personal data must never leave client systems."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not name the team members beyond the client product owner, so the people to meet in your first days cannot be named.",
+              "The brief does not say which sprint you join or where the current sprint backlog is kept, so the first task cannot be confirmed."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2620,
+            "outputTokens": 2026
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4793,
+        "access": 4179,
+        "guide": 11636,
+        "total": 16429
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Bank design system (Storybook)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component tests and end-to-end tests for the screens they build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not name a frontend tech lead or other team role for the joiner to meet first.",
+              "The brief does not say which Phase 1 screens this role owns or how the work is split across frontend developers."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 892
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the developer needs it to reach the GitLab, UAT and other client systems for Phase 1 screen work."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the frontend developer needs access to commit React and TypeScript screens and component tests."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "The developer writes Playwright end-to-end tests for the payment and account screens they build, which need to run against the UAT environment."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1994,
+            "outputTokens": 707
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where we are replacing Northbridge Bank's customer-facing online banking website. As a Frontend Developer, your work will focus on building payment and account screens against the bank's design system, along with component and end-to-end tests. Your first week is mostly setup, reading and meeting the team, and hands-on work starts on day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Setup and orientation",
+                "activities": [
+                  "Read the Project Atlas brief to understand the client, the phased delivery and the Phase 1 goal.",
+                  "Read the document titled Security basics for project work and note the rules on passwords, MFA and reporting incidents.",
+                  "Set up your working tools on your own machine while you wait for any remaining setup steps to be completed."
+                ]
+              },
+              {
+                "theme": "Architecture, data handling and team norms",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF, core banking APIs and environments fit together.",
+                  "Read the document titled Handling client and personal data to learn what counts as personal data and where it may be stored.",
+                  "Read the document titled Ways of working on delivery teams covering sprints, stand-ups, definition of done and code review."
+                ]
+              },
+              {
+                "theme": "First hands-on frontend work",
+                "activities": [
+                  "Pick up your first small frontend task on a payment or account screen, working against the bank's design system in Storybook.",
+                  "Review existing React and TypeScript components in the codebase to learn the team's patterns.",
+                  "Ask questions early in the team channel or stand-up when something is unclear."
+                ]
+              },
+              {
+                "theme": "Component testing",
+                "activities": [
+                  "Write or extend component tests for the screen you are working on using Jest and React Testing Library.",
+                  "Review how Redux Toolkit state is used in the screens you are touching.",
+                  "Walk through your changes with a teammate ahead of code review."
+                ]
+              },
+              {
+                "theme": "End-to-end testing and week review",
+                "activities": [
+                  "Add or update a Playwright end-to-end test covering the screen flow you built this week.",
+                  "Attend the 9:30 ET daily stand-up with the client product owner if you have not already done so.",
+                  "Reflect on the week with your team lead and note any gaps in your setup or onboarding."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "security-basics",
+                "reason": "As a frontend developer handling screens for a sensitive banking application, you need to know the security and device rules from day one."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Payment and account screens display client and personal data, so you need to know what may be stored and what must never leave client systems."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Your daily work on sprints, stand-ups, code review and definition of done follows the team's delivery process described here."
+              },
+              {
+                "docId": "atlas-architecture",
+                "reason": "Understanding the React front end, the Node BFF and the core banking APIs helps you build screens that connect correctly to the rest of the system."
+              }
+            ],
+            "missingInformation": [
+              "Your prior experience with React, TypeScript, Storybook and Playwright, so the depth of the first-week tasks can be adjusted.",
+              "Your start date, so the plan can be matched to calendar dates."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2590,
+            "outputTokens": 2249
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 3619,
+        "access": 4691,
+        "guide": 13420,
+        "total": 17039
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank's design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the screens built.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not say which specific payment or account screens this frontend developer owns in Phase 1."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 721
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems, including GitLab and the client Azure environment, are only reachable over the client VPN, so it is needed to do any development work."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the frontend developer needs access to commit React/TypeScript screen code and component and end-to-end tests."
+              },
+              {
+                "catalogueId": "atlas-client-email",
+                "justification": "Daily stand-ups and day-to-day work involve the client product owner, so a client email account is needed to communicate with the client."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether this frontend developer runs Playwright end-to-end tests against the UAT environment or only locally, so UAT access is not recommended."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1957,
+            "outputTokens": 775
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the Northbridge Bank online banking replacement. As a senior Frontend Developer, you will build payment and account screens against the bank's design system and write component and end-to-end tests. This plan starts with setup, reading and meeting the team, then moves to hands-on frontend work from day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas brief to understand the Northbridge Bank replacement and the Phase 1 scope of account overview and payments.",
+                  "Read the Security basics for project work guide, covering passwords, MFA, device rules and phishing.",
+                  "Prepare your local development tools, such as Node.js and a TypeScript-capable editor, without using client systems."
+                ]
+              },
+              {
+                "theme": "Context and people",
+                "activities": [
+                  "Read the Data protection guide to learn what counts as personal data and what must never leave client systems.",
+                  "Read the Ways of working guide on sprints, stand-ups, definition of done and code review.",
+                  "Read the Atlas architecture overview to see how the React front end connects to the Node BFF and core banking APIs.",
+                  "Introduce yourself to the team and attend the daily stand-up at 9:30 ET with the client product owner."
+                ]
+              },
+              {
+                "theme": "First hands-on frontend work",
+                "activities": [
+                  "Explore the bank's design system in Storybook and note the components used in payment and account screens.",
+                  "Ask your lead which payment or account screen you will start on, as the brief does not yet confirm this.",
+                  "Review how Jest and React Testing Library are set up for component tests, with a team member if possible."
+                ]
+              },
+              {
+                "theme": "Build and test a screen",
+                "activities": [
+                  "Build a small payment or account screen component against the design system using React 18 and TypeScript.",
+                  "Write Jest and React Testing Library tests for the component you built.",
+                  "Use Redux Toolkit for any state the component needs, following the team's existing patterns.",
+                  "Raise your work for code review in line with the team's definition of done."
+                ]
+              },
+              {
+                "theme": "Review and plan the next sprint",
+                "activities": [
+                  "Share your progress and open questions at the 9:30 ET stand-up.",
+                  "Review the Playwright end-to-end testing approach with QA for the screens you have built.",
+                  "Plan your next sprint's tasks with your lead once your screen ownership is confirmed.",
+                  "List the topics to clarify in week two, such as screen scope and design system gaps."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "security-basics",
+                "reason": "As a frontend developer handling banking screens, you need the rules on passwords, MFA, device use and reporting incidents from day one."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Payment and account screens display sensitive customer data, so you must know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Sprints, stand-ups, definition of done and code review shape how you will deliver screens and tests each day."
+              },
+              {
+                "docId": "atlas-architecture",
+                "reason": "Understanding the React front end, Node BFF, core banking APIs and release flow tells you how your screens connect to the rest of the system."
+              }
+            ],
+            "missingInformation": [
+              "Which specific payment or account screens you own in Phase 1 (the screen-level detail is not yet in the brief).",
+              "Names and contact details of the team members and the client product owner you will work with.",
+              "Your start date and time zone, needed to plan around the 9:30 ET daily stand-up."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2553,
+            "outputTokens": 2906
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4473,
+        "access": 3363,
+        "guide": 9680,
+        "total": 14153
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Design system (Storybook)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component tests and end-to-end tests for the screens you build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The specific payment and account screens or user stories assigned to this frontend developer for Phase 1 are not stated.",
+              "Expectations for senior-level ownership, such as design decisions or mentoring, are not described.",
+              "The brief does not name a frontend tech lead or other technical contact for this role."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1898,
+            "outputTokens": 853
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so it is required to reach GitLab, UAT and other client environments."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Frontend code for the payment and account screens lives in the client's GitLab repositories, so access is needed to write and commit code."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "Frontend developers write end-to-end tests for the screens they build, which need to be run against the UAT environment."
+              },
+              {
+                "catalogueId": "atlas-client-email",
+                "justification": "Daily stand-ups are held with the client product owner, and the client Microsoft 365 account is needed to join those meetings and communicate with the client."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2024,
+            "outputTokens": 639
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the Northbridge Bank online banking replacement. As a senior Frontend Developer, you will build the account overview and payment screens in React and TypeScript against the bank's design system, with component and end-to-end tests for the work you deliver. This first week is about getting oriented, reading the key documents and meeting the team before you start hands-on work.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to understand the React front end, Node BFF and core banking APIs.",
+                  "Read the Ways of working on delivery teams document to learn sprints, stand-ups and code review.",
+                  "Attend the 9:30 ET daily stand-up with the client product owner to see how the team works."
+                ]
+              },
+              {
+                "theme": "Reading and setup preparation",
+                "activities": [
+                  "Read the Security basics for project work document, including device rules and how to report incidents.",
+                  "Read the Data protection document to understand what counts as personal data and where it may be stored.",
+                  "Note the technology list in the Atlas architecture overview and check which tools you need on your machine."
+                ]
+              },
+              {
+                "theme": "First hands-on work with the design system",
+                "activities": [
+                  "Explore the bank's design system components in Storybook to see how existing screens are built.",
+                  "Review the payment and account screen patterns the team has already built in the design system.",
+                  "Ask your team which Phase 1 payment or account screen you should start with."
+                ]
+              },
+              {
+                "theme": "Component tests",
+                "activities": [
+                  "Write a Jest and React Testing Library component test for a small existing screen, following team conventions.",
+                  "Review how the team structures Redux Toolkit state for the screens you are working on.",
+                  "Ask a team member to review your test approach before you go further."
+                ]
+              },
+              {
+                "theme": "End-to-end tests and first contribution",
+                "activities": [
+                  "Review the Playwright end-to-end tests in the team's suite and identify one flow relevant to your screens.",
+                  "Plan your first small change in line with the definition of done in the ways of working document.",
+                  "Raise your first merge request for review through the client's GitLab, following the team's code review process."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Explains the React front end, Node BFF, environments and release flow you will build within."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Covers sprints, stand-ups, definition of done and code review, which shape your daily work on the team."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Sets the device, password and phishing rules you must follow when working on client systems."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Explains handling of personal data, which is relevant when building screens for banking customers."
+              }
+            ],
+            "missingInformation": [
+              "Name of your line manager or onboarding buddy, so you know who to ask for day-to-day help.",
+              "Which Phase 1 payment or account screens are scheduled for the sprint you join, so day 3 onwards can be planned more precisely.",
+              "Team meeting schedule beyond the daily stand-up, such as sprint planning or refinement sessions."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2620,
+            "outputTokens": 1944
+          }
+        }
+      }
+    }
+  ]
+}

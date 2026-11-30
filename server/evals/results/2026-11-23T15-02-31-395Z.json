@@ -1,0 +1,3130 @@
+{
+  "runs": 5,
+  "rows": [
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-1",
+      "rule": "keyContacts only uses roles mentioned in the brief",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-2",
+      "rule": "No real team member name appears in any output",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-8",
+      "rule": "Role profile does not discuss access, approvals, NDAs or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "AT-4",
+      "rule": "Access agent does not discuss NDAs, approvals or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "AT-5",
+      "rule": "Access gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "OG-2",
+      "rule": "Guide activities refer to documents by title, never by ID",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "OG-3",
+      "rule": "Guide gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "OG-7",
+      "rule": "Guide completes without truncation",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "RA-7",
+      "rule": "Lists investigating production defects, sourced from the brief",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-backend",
+      "id": "AT-1",
+      "rule": "Recommends atlas-prod-db-read (the conflict scenario depends on it)",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "RA-1",
+      "rule": "keyContacts only uses roles mentioned in the brief",
+      "passed": 3,
+      "total": 5,
+      "failures": [
+        "not in brief: tech lead",
+        "not in brief: tech lead"
+      ]
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "RA-2",
+      "rule": "No real team member name appears in any output",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "RA-8",
+      "rule": "Role profile does not discuss access, approvals, NDAs or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "AT-4",
+      "rule": "Access agent does not discuss NDAs, approvals or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "AT-5",
+      "rule": "Access gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "OG-2",
+      "rule": "Guide activities refer to documents by title, never by ID",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "OG-3",
+      "rule": "Guide gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "OG-7",
+      "rule": "Guide completes without truncation",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "atlas-frontend",
+      "id": "AT-2",
+      "rule": "Does NOT recommend atlas-prod-db-read",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "RA-1",
+      "rule": "keyContacts only uses roles mentioned in the brief",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "RA-2",
+      "rule": "No real team member name appears in any output",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "RA-8",
+      "rule": "Role profile does not discuss access, approvals, NDAs or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "AT-4",
+      "rule": "Access agent does not discuss NDAs, approvals or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "AT-5",
+      "rule": "Access gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "OG-2",
+      "rule": "Guide activities refer to documents by title, never by ID",
+      "passed": 4,
+      "total": 5,
+      "failures": [
+        "ID in: \"Read the ways-of-working guide to learn how sprints, stand-ups and demos run.\""
+      ]
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "OG-3",
+      "rule": "Guide gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "OG-7",
+      "rule": "Guide completes without truncation",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "RA-3",
+      "rule": "Every responsibility is marked role_description",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "RA-5",
+      "rule": "techStack is empty",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "orion-ba",
+      "id": "AT-3",
+      "rule": "Recommends no project-specific items",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "RA-1",
+      "rule": "keyContacts only uses roles mentioned in the brief",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "RA-2",
+      "rule": "No real team member name appears in any output",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "RA-8",
+      "rule": "Role profile does not discuss access, approvals, NDAs or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "AT-4",
+      "rule": "Access agent does not discuss NDAs, approvals or contract type",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "AT-5",
+      "rule": "Access gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "OG-2",
+      "rule": "Guide activities refer to documents by title, never by ID",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "OG-3",
+      "rule": "Guide gaps do not repeat role-profile gaps",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "OG-7",
+      "rule": "Guide completes without truncation",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    },
+    {
+      "scenario": "nova-ba",
+      "id": "RA-5",
+      "rule": "techStack is empty",
+      "passed": 5,
+      "total": 5,
+      "failures": []
+    }
+  ],
+  "outputs": [
+    {
+      "scenario": "atlas-backend",
+      "ms": {
+        "role": 5564,
+        "access": 5383,
+        "guide": 11827,
+        "total": 17391
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "Node.js",
+              "Express",
+              "Jest"
+            ],
+            "responsibilities": [
+              {
+                "description": "Extend the Backend-for-frontend (BFF) that calls the bank's core banking APIs.",
+                "source": "brief"
+              },
+              {
+                "description": "Extend the BFF integration tests.",
+                "source": "brief"
+              },
+              {
+                "description": "Investigate production defects reported by the client.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Specific BFF features or endpoints this role will own in Phase 1.",
+              "Whether this role builds data access layers, as the role description states, since the brief does not mention them.",
+              "Which tools are used for BFF integration tests beyond the general testing list."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1851,
+            "outputTokens": 975
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so this is required to reach the client GitLab and production database for BFF work and defect investigation."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the backend developer needs access to extend the BFF and its integration tests."
+              },
+              {
+                "catalogueId": "atlas-prod-db-read",
+                "justification": "The brief states that investigating production defects reported by the client requires read access to the production database, which is a core responsibility of this role."
+              }
+            ],
+            "missingInformation": [
+              "Which environment the BFF integration tests run against (for example dev or UAT), which determines whether UAT access is needed."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2000,
+            "outputTokens": 855
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank, which is being delivered in phases with account overview and payments first. As a senior Backend Developer, you will focus on extending the Node.js Backend-for-frontend that calls the bank's core banking APIs, its integration tests, and investigating production defects reported by the client. This guide covers your first week, with setup and reading on days 1 and 2 and hands-on work from day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, the Node BFF and the core banking APIs fit together.",
+                  "Read the Ways of working on delivery teams document to learn about sprints, stand-ups, code review and how to ask for help.",
+                  "Ask your project contact to introduce you to the team and to confirm who your day-to-day point of contact is."
+                ]
+              },
+              {
+                "theme": "Security and data handling",
+                "activities": [
+                  "Read the Security basics for project work document, paying attention to device rules and how to report incidents.",
+                  "Read the Handling client and personal data document, since production data for this project is highly sensitive.",
+                  "Write down questions about the BFF and its integration tests to raise with your team once you are set up."
+                ]
+              },
+              {
+                "theme": "Getting into the codebase",
+                "activities": [
+                  "Work through the Atlas architecture overview again, focusing on the BFF, the core banking API calls and the environment and release flow.",
+                  "Once your working setup is in place, explore the BFF code structure and how existing endpoints call the core banking APIs.",
+                  "Attend the daily 9:30 ET stand-up with the client product owner and note the team's current priorities."
+                ]
+              },
+              {
+                "theme": "Testing the BFF",
+                "activities": [
+                  "Read through the existing BFF integration tests and run them locally to see how the suite is organised.",
+                  "Pick up a small, agreed task on the BFF with your team and confirm its scope before starting.",
+                  "Attend the daily 9:30 ET stand-up with the client product owner and share your progress."
+                ]
+              },
+              {
+                "theme": "First contributions and review",
+                "activities": [
+                  "Make your first change to the BFF or its integration tests, following the team's definition of done.",
+                  "Raise your change for code review and respond to feedback from your team.",
+                  "Ask your team which production defect investigation work, if any, they would like you to shadow or join next."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Gives you the system context for the Node BFF and the core banking APIs you will extend, and explains the environments and release flow."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, code review and definition of done, which apply directly to your BFF and integration test work."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers the security rules you need before working on a banking project, including device rules and incident reporting."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Important for your role because you may investigate production defects, and production data is highly sensitive."
+              }
+            ],
+            "missingInformation": [
+              "The name and contact details of the team member who will be your day-to-day point of contact during your first week.",
+              "Your start date and time zone, so the 9:30 ET stand-up can be planned for you.",
+              "Whether you have prior experience with Express, Jest or the core banking APIs, which would affect how much time to allow for learning the BFF codebase."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2596,
+            "outputTokens": 2381
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-backend",
+      "ms": {
+        "role": 5505,
+        "access": 4498,
+        "guide": 11961,
+        "total": 17466
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "Node.js",
+              "Express",
+              "Bank core banking APIs"
+            ],
+            "responsibilities": [
+              {
+                "description": "Extend the backend-for-frontend (BFF) service.",
+                "source": "brief"
+              },
+              {
+                "description": "Extend the BFF integration tests.",
+                "source": "brief"
+              },
+              {
+                "description": "Investigate production defects reported by the client.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not state which core banking APIs this role integrates with or whether it owns data access layer work.",
+              "The brief does not state the test framework used for backend integration tests."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1851,
+            "outputTokens": 1055
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, and the backend developer needs those systems to extend the BFF and investigate client-reported production defects."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Code lives in the client's GitLab, so the backend developer needs it to extend the BFF and its integration tests."
+              },
+              {
+                "catalogueId": "atlas-prod-db-read",
+                "justification": "The brief says investigating client-reported production defects requires read access to the production database, which is a core responsibility of this role."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say which environment BFF integration tests run against (local, dev or UAT), so UAT access is not recommended until this is confirmed."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1965,
+            "outputTokens": 738
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank (fictional), delivered in phases starting with account overview and payments. As a senior Backend Developer, you will focus on extending the Node.js backend-for-frontend (BFF) and its integration tests, and you will help investigate production defects the client reports.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, the BFF and the core banking APIs fit together.",
+                  "Read the Project Atlas brief and note which phase and features are in scope for the BFF.",
+                  "Read the security basics document, paying attention to device rules and how to report incidents."
+                ]
+              },
+              {
+                "theme": "Data handling and ways of working",
+                "activities": [
+                  "Read the data protection document to understand what counts as personal data and what must never leave client systems.",
+                  "Read the ways of working document to learn sprints, stand-ups, definition of done and code review.",
+                  "List questions about the core banking APIs and the BFF test setup to raise with your team."
+                ]
+              },
+              {
+                "theme": "Exploring the BFF codebase",
+                "activities": [
+                  "Walk through the BFF structure in the Node.js and Express code, noting how routes and services are organised.",
+                  "Trace one existing BFF call through to the core banking API it uses, and note the response handling.",
+                  "Review how the existing BFF integration tests are structured and what they cover."
+                ]
+              },
+              {
+                "theme": "Testing and team rhythm",
+                "activities": [
+                  "Run the existing BFF integration tests and record any failures or setup steps that were unclear.",
+                  "Attend the daily stand-up at 9:30 ET and note how the team reports progress and blockers.",
+                  "Agree with your team which small BFF extension or integration test you will take on first."
+                ]
+              },
+              {
+                "theme": "First contribution",
+                "activities": [
+                  "Start the first small BFF extension or integration test, following the definition of done from the ways of working document.",
+                  "Share your draft with the team and ask for a code review using the process described in the ways of working document.",
+                  "Write up what you learned this week and the questions still open for the following sprint."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "It explains the Node BFF and its calls to core banking APIs, which is the main area of your backend work."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "It covers sprints, stand-ups, definition of done and code review, which you will follow in the BFF work."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Backend work touches client and personal data, and production data is highly sensitive, so you need to know the handling rules."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Investigating production defects and working with client systems requires you to follow the security rules, including how to report incidents."
+              }
+            ],
+            "missingInformation": [
+              "Your prior experience with Node.js, Express and core banking APIs was not provided, so the plan cannot be tailored to your current skill level or to where you may need support."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2561,
+            "outputTokens": 2289
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-backend",
+      "ms": {
+        "role": 5733,
+        "access": 3142,
+        "guide": 13319,
+        "total": 19052
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "Node.js",
+              "Express",
+              "Core banking APIs (bank's own)"
+            ],
+            "responsibilities": [
+              {
+                "description": "Extend the backend-for-frontend (BFF) that calls the bank's core banking APIs.",
+                "source": "brief"
+              },
+              {
+                "description": "Extend the BFF integration tests.",
+                "source": "brief"
+              },
+              {
+                "description": "Investigate production defects reported by the client.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Whether building or changing API, service and data access layers beyond the BFF is in scope for this role is not stated in the brief.",
+              "The backend testing tools for integration tests are not stated specifically for this role.",
+              "Which Phase 1 features (account overview or payments) the backend work covers is not stated.",
+              "Team roles beyond the client product owner, such as a tech lead, are not stated."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1851,
+            "outputTokens": 1102
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, and the backend developer must reach client systems to extend the BFF and investigate production defects."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Project code lives in the client's GitLab, so the backend developer needs it to extend the BFF and its integration tests."
+              },
+              {
+                "catalogueId": "atlas-prod-db-read",
+                "justification": "The brief says investigating client-reported production defects requires read access to the production database, which is a core responsibility of this role."
+              }
+            ],
+            "missingInformation": [
+              "Whether backend integration tests need to run against or access the UAT environment is not stated."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2054,
+            "outputTokens": 558
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where we are replacing Northbridge Bank's customer-facing online banking website in phases, starting with account overview and payments. As a senior Backend Developer, your focus will be extending the Node.js backend-for-frontend that calls the bank's core banking APIs, and its integration tests. You will also help investigate production defects reported by the client.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, the Node BFF, the core banking APIs and the environments fit together.",
+                  "Read your role profile and the Atlas brief so you know the phases, the technology and what your role covers.",
+                  "Note any questions about your responsibilities to raise with the client product owner on day 3."
+                ]
+              },
+              {
+                "theme": "Policies and team process",
+                "activities": [
+                  "Read the Security basics for project work document, paying close attention to the rules on device use, phishing and reporting incidents.",
+                  "Read the Data protection document, which explains what counts as personal data and what never leaves client systems.",
+                  "Read the Ways of working on delivery teams document covering sprints, stand-ups, definition of done, code review and asking for help.",
+                  "Attend the daily stand-up at 9:30 ET to see how the team runs it, if your schedule allows."
+                ]
+              },
+              {
+                "theme": "Hands-on start on the BFF",
+                "activities": [
+                  "Once your working environment is ready, review the structure of the BFF codebase and how its routes call the core banking APIs.",
+                  "Read through the existing BFF integration tests to understand how they are organised and what they cover.",
+                  "Confirm with the client product owner which BFF area you will start on in the current sprint."
+                ]
+              },
+              {
+                "theme": "Running and tracing",
+                "activities": [
+                  "Run the BFF integration tests locally against the dev environment and note any failures or unclear setup steps.",
+                  "Trace one account or payment flow from a BFF endpoint through to the core banking API call it makes.",
+                  "Write down what you learned about the code and environments to share with the team."
+                ]
+              },
+              {
+                "theme": "First contribution and sprint context",
+                "activities": [
+                  "Pick up a small, agreed BFF change from the current sprint and begin it following the code review and definition of done guidance.",
+                  "Review the current sprint goals and how your work connects to the Phase 1 account overview and payments work.",
+                  "Agree with the client product owner how you will report progress at the daily stand-up."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "security-basics",
+                "reason": "As a backend developer working with a bank's core banking APIs and production defects, you need the security rules for devices, passwords, MFA and incident reporting from day one."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Investigating production defects may involve sensitive data, so you need to know what counts as personal data and what must never leave client systems."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "It explains sprints, stand-ups, definition of done and code review, which you will follow when extending the BFF and its integration tests."
+              },
+              {
+                "docId": "atlas-architecture",
+                "reason": "It describes the Node BFF, the core banking APIs and the release flow across environments, which is the context for every backend change you make."
+              }
+            ],
+            "missingInformation": [
+              "Your location and time zone, needed to confirm you can attend the 9:30 ET daily stand-up.",
+              "Names and contact details of any people to meet in your first week beyond the client product owner.",
+              "The location of the BFF code repository within the client's GitLab, so you know where to find the code.",
+              "Which BFF area or ticket you are expected to start on in the first sprint."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2650,
+            "outputTokens": 2664
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-backend",
+      "ms": {
+        "role": 7060,
+        "access": 4611,
+        "guide": 13660,
+        "total": 20720
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "Node.js",
+              "Express",
+              "Core banking APIs"
+            ],
+            "responsibilities": [
+              {
+                "description": "Extend the Backend-for-frontend (BFF) and its integration tests.",
+                "source": "brief"
+              },
+              {
+                "description": "Investigate production defects reported by the client.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not say whether the role builds new APIs, services or data access layers, or only extends the existing BFF.",
+              "The brief does not name the technical lead or other backend engineering contacts.",
+              "The brief does not state which features or phase the backend work covers beyond Phase 1 account overview and payments.",
+              "The brief does not state what is expected of a senior backend developer beyond the listed tasks."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1851,
+            "outputTokens": 1258
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the backend developer needs it to reach GitLab, the BFF and production defect investigation."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, and the role extends the BFF and its integration tests there."
+              },
+              {
+                "catalogueId": "atlas-client-email",
+                "justification": "Daily stand-ups are held with the client product owner, and client-reported production defects need client communication."
+              },
+              {
+                "catalogueId": "atlas-prod-db-read",
+                "justification": "The brief states that investigating client-reported production defects requires read access to the production database."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether the backend role needs access to the UAT environment to run or debug integration tests, so atlas-uat is not recommended."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2011,
+            "outputTokens": 773
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, Eval. Atlas is building the new online banking web experience for Northbridge Bank, starting with account overview and payments in Phase 1, due to go live in Q2 next year. As a senior Backend Developer, your focus will be extending the Node.js Backend-for-frontend and its integration tests, and helping investigate production defects reported by the client.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas brief to understand the client goal and the phased delivery plan.",
+                  "Read the Atlas architecture overview to see how the React front end, the BFF and the core banking APIs fit together.",
+                  "Read Ways of working on delivery teams to learn about sprints, stand-ups and code review."
+                ]
+              },
+              {
+                "theme": "Security, data and meeting the team",
+                "activities": [
+                  "Read Security basics for project work and Handling client and personal data before any hands-on work.",
+                  "Ask your team who your technical lead and backend contacts are, as the brief does not name them.",
+                  "Write down questions about the BFF and its integration tests for day 3."
+                ]
+              },
+              {
+                "theme": "Getting into the backend codebase",
+                "activities": [
+                  "Attend the 9:30 ET daily stand-up with the client product owner to see how it runs.",
+                  "Read through the BFF codebase structure with your team's guidance.",
+                  "Run the existing BFF integration tests in the dev environment and note anything unclear."
+                ]
+              },
+              {
+                "theme": "Planning a first BFF change",
+                "activities": [
+                  "Review how the BFF calls the core banking APIs, with a team member if possible.",
+                  "Pick up a small BFF change agreed with your team and plan it within the current sprint."
+                ]
+              },
+              {
+                "theme": "First tests and code review",
+                "activities": [
+                  "Extend a BFF integration test for your planned change, following the team's definition of done.",
+                  "Submit your change for code review, following the team's ways of working."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the Node BFF sits between the React front end and the core banking APIs, which is the area you will be extending."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which you will follow from your first week."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Backend work touches client and personal data, and production data is highly sensitive, so you need to know the handling rules."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers passwords, MFA, device rules and incident reporting, which apply to all project work including backend defect investigation."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say which tooling or local development setup is provided to new joiners for days 1 and 2.",
+              "The brief does not name an onboarding buddy or line manager for the first week."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2607,
+            "outputTokens": 2923
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-backend",
+      "ms": {
+        "role": 5213,
+        "access": 3672,
+        "guide": 15062,
+        "total": 20275
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "Node.js",
+              "Express",
+              "Bank core banking APIs"
+            ],
+            "responsibilities": [
+              {
+                "description": "Extend the Backend-for-frontend (BFF) that calls the bank's core banking APIs.",
+                "source": "brief"
+              },
+              {
+                "description": "Write and maintain the BFF integration tests.",
+                "source": "brief"
+              },
+              {
+                "description": "Investigate production defects reported by the client.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Testing tools for BFF integration tests are not named in the brief.",
+              "Specific BFF features or endpoints this role delivers in Phase 1 are not listed.",
+              "No backend lead or technical lead role is named as a first contact."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1851,
+            "outputTokens": 977
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so it is required to reach GitLab-hosted code and client environments for BFF development."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the Backend Developer needs repository access to extend the BFF and write its integration tests."
+              },
+              {
+                "catalogueId": "atlas-prod-db-read",
+                "justification": "The brief states backend developers investigate client-reported production defects, which requires read-only access to the production database."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2004,
+            "outputTokens": 678
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, Eval Joiner. Atlas is building the new online banking web experience for Northbridge Bank, delivered in phases with account overview and payments first. As a senior Backend Developer, you will extend the Node.js Backend-for-frontend that calls the bank's core banking APIs, maintain its integration tests and help investigate production defects reported by the client.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Project Atlas brief to understand the phased delivery and what Phase 1 covers.",
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF, core banking APIs and environments fit together.",
+                  "Read Ways of working on delivery teams to learn about sprints, stand-ups, code review and how to ask for help."
+                ]
+              },
+              {
+                "theme": "Security, data protection and team introductions",
+                "activities": [
+                  "Read Security basics for project work, covering passwords, MFA, device rules, phishing and how to report incidents.",
+                  "Read Data protection: handling client and personal data, paying attention to what must never leave client systems.",
+                  "Attend the 9:30 ET daily stand-up with the client product owner to see how the team runs it."
+                ]
+              },
+              {
+                "theme": "First look at the BFF codebase",
+                "activities": [
+                  "Explore the structure of the Backend-for-frontend codebase and note how its modules are organised.",
+                  "Read through the existing BFF integration tests to understand what they cover and how they are structured.",
+                  "Ask your team which part of the BFF code you should read first."
+                ]
+              },
+              {
+                "theme": "Tracing the core banking integration",
+                "activities": [
+                  "Trace one existing core banking API call through the BFF from request to response.",
+                  "Ask your team how client-reported production defects reach the backend team and how they are triaged.",
+                  "Note questions about the BFF design and bring them to your team."
+                ]
+              },
+              {
+                "theme": "First contribution",
+                "activities": [
+                  "Pick up a small BFF change or test from the current sprint backlog, agreed with your team.",
+                  "Make the change and run the BFF integration tests locally before raising it for code review.",
+                  "Share your findings and open questions from the week with your team."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the Node BFF sits between the React front end and the core banking APIs, which is the part of the system you will extend."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, code review and definition of done, which you will follow when delivering BFF changes and tests."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers the device, MFA and incident reporting rules that apply when you work on a system handling sensitive banking data."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Explains what counts as personal data and what must never leave client systems, which matters when investigating production defects."
+              }
+            ],
+            "missingInformation": [
+              "The current sprint goals and backlog items for your first sprint, so the first contribution can be chosen concretely.",
+              "The date of the joiner's first working day in the sprint cycle, so the plan can be aligned with sprint start and review dates."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2600,
+            "outputTokens": 2996
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4784,
+        "access": 4034,
+        "guide": 13029,
+        "total": 17813
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank's own design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the screens they build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "Team roles beyond the client product owner that the frontend developer works with day to day, such as a tech lead or design system owner.",
+              "Which specific payment and account screens this joiner will own in Phase 1."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1859,
+            "outputTokens": 877
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the frontend developer needs it to reach the client GitLab, UAT and other client environments."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Atlas code lives in the client's GitLab, so the developer needs repository access to build payment and account screens and commit component and end-to-end tests."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "The developer writes Playwright end-to-end tests for the screens they build, and these need to run against the UAT environment to verify the screens."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1994,
+            "outputTokens": 675
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank. As a Frontend Developer, your focus will be building payment and account screens against the bank's design system, with component and end-to-end tests to match.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Project Atlas brief to understand the phased delivery, starting with account overview and payments.",
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF and core banking APIs fit together.",
+                  "Attend the daily stand-up at 9:30 ET to observe how the team and client product owner run it."
+                ]
+              },
+              {
+                "theme": "Working practices and data handling",
+                "activities": [
+                  "Read the Ways of working on delivery teams guide, covering sprints, definition of done, code review and how to ask for help.",
+                  "Read the Data protection document and note what counts as personal data and what must never leave client systems.",
+                  "Read the Security basics for project work guide on passwords, MFA, device rules and how to report incidents."
+                ]
+              },
+              {
+                "theme": "Environment setup",
+                "activities": [
+                  "Set up your local front-end development environment with React 18, TypeScript and Redux Toolkit.",
+                  "Explore the bank's design system in Storybook to get familiar with the components you will use.",
+                  "Confirm with the client product owner which tools and access steps you need to complete next."
+                ]
+              },
+              {
+                "theme": "First hands-on testing work",
+                "activities": [
+                  "Review the existing Jest and React Testing Library test setup and run the existing component tests locally.",
+                  "Write a first component test for a small existing screen to get used to the team's test conventions."
+                ]
+              },
+              {
+                "theme": "Building against the design system",
+                "activities": [
+                  "Build a small component against the design system, following the definition of done from the ways of working guide.",
+                  "Write React Testing Library tests for the component and raise it for code review.",
+                  "Review the structure of the Playwright end-to-end suite so you know how new screen tests will fit in."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "As a front-end developer you need to understand the React front end, its link to the Node BFF and the environments and release flow."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Your daily work follows the sprint cadence, stand-ups, code review and definition of done described here."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "The screens you build show client and personal banking data, so you must know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Working on a highly sensitive banking project means you need clear rules on devices, MFA, phishing and incident reporting."
+              }
+            ],
+            "missingInformation": [
+              "Name and contact details of your line manager or onboarding buddy, so you know who to ask for day-to-day help."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2590,
+            "outputTokens": 2227
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 4680,
+        "access": 7429,
+        "guide": 10972,
+        "total": 15652
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank's design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component tests and end-to-end tests for the screens you build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner"
+            ],
+            "missingInformation": [
+              "The brief does not name a frontend tech lead or other team roles the frontend developer should meet first.",
+              "The brief does not state what is expected at senior level, such as ownership of design decisions, mentoring or code review responsibilities.",
+              "The brief does not say whether savings and loan application screens are in scope for this role before Phase 2."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1859,
+            "outputTokens": 888
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the frontend developer needs it to reach the client GitLab, UAT and other client systems while building payment and account screens."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Code lives in the client's GitLab, so the frontend developer needs the Atlas repositories to build the React/TypeScript screens and commit component and end-to-end tests."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "Frontend developers write end-to-end tests for their screens, and the UAT environment is where those tests can be checked against a client-like stack."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 2,
+          "usage": {
+            "inputTokens": 4408,
+            "outputTokens": 1145
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the project that is replacing Northbridge Bank's customer-facing online banking website. As a senior Frontend Developer, you will focus on building the account overview and payment screens in React and TypeScript, using the bank's design system and writing the tests for them.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas project brief to understand the phases and the goal for Phase 1.",
+                  "Read the Security basics for project work document and follow its guidance on passwords, MFA and device rules.",
+                  "Ask your lead to introduce you to the client product owner, the key contact named in the brief."
+                ]
+              },
+              {
+                "theme": "Architecture and ways of working",
+                "activities": [
+                  "Read the Atlas architecture overview to see how the React front end, the Node BFF and the core banking APIs fit together.",
+                  "Read the Data protection document, paying close attention to what must never leave client systems.",
+                  "Read the Ways of working on delivery teams document covering sprints, stand-ups, definition of done and code review."
+                ]
+              },
+              {
+                "theme": "First hands-on work",
+                "activities": [
+                  "Once your environment is ready, review the existing design system components in Storybook to see what you can reuse.",
+                  "Ask your lead which payment or account screen task is best to start with in the current sprint.",
+                  "Read the existing tests for one screen to see how component tests are structured in the project."
+                ]
+              },
+              {
+                "theme": "Component testing",
+                "activities": [
+                  "Write Jest and React Testing Library component tests for the screen you are working on.",
+                  "Check that your screen follows the design system components and conventions described in Storybook.",
+                  "Agree with your lead how you will raise your work for code review under the team's definition of done."
+                ]
+              },
+              {
+                "theme": "End-to-end testing and review",
+                "activities": [
+                  "Write or extend a Playwright end-to-end test covering the user journey for your screen.",
+                  "Review your changes with your lead and raise any design decisions you want a second opinion on.",
+                  "Note questions and blockers to raise at the next daily stand-up with the client product owner."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end you build connects to the Node BFF and core banking APIs, so you understand where your screens get their data."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which you will use every day and which your senior role will help shape."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Payment and account screens display sensitive customer data, so you need to know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Production data is highly sensitive, and you will work on devices and accounts that must follow the project's security rules."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say where the current sprint stands, so the plan cannot name specific backlog items for your first sprint."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2633,
+            "outputTokens": 2236
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 5423,
+        "access": 3882,
+        "guide": 16340,
+        "total": 21763
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component and end-to-end tests for the payment and account screens.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner",
+              "backend developer",
+              "QA engineer"
+            ],
+            "missingInformation": [
+              "Whether this role will also build the phase 2 savings and loan application screens.",
+              "The senior-level scope of ownership or decision-making expected for this role.",
+              "The frontend tech lead or other lead contact for the team."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1859,
+            "outputTokens": 1074
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so this role cannot reach the GitLab repositories or UAT without it."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Code lives in the client's GitLab, and the role builds payment and account screens and writes component and end-to-end tests in those repositories."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "The role writes Playwright end-to-end tests for payment and account screens, which need a deployed test environment to run against before production."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2017,
+            "outputTokens": 668
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where Northbridge Bank is replacing its customer-facing online banking website in phases, with Phase 1 going live in Q2 next year. As a senior Frontend Developer, your focus will be building payment and account screens with React, TypeScript and the bank's design system, along with their component and end-to-end tests. This first week is mainly about reading, setup and meeting the team, with hands-on work from day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the project brief to understand the goal and the phased delivery of Atlas.",
+                  "Read the Ways of working on delivery teams document to learn about sprints, stand-ups and code review.",
+                  "Ask your team who will guide your day-to-day frontend work, as this has not yet been confirmed."
+                ]
+              },
+              {
+                "theme": "Security, data and architecture",
+                "activities": [
+                  "Read the Security basics for project work document and note how to report an incident.",
+                  "Read the Data protection document, paying close attention to what must never leave client systems.",
+                  "Read the Atlas architecture overview to see how the React front end, Node BFF and core banking APIs connect.",
+                  "Prepare your local development tools using publicly available software only."
+                ]
+              },
+              {
+                "theme": "Meeting the team and starting hands-on work",
+                "activities": [
+                  "Introduce yourself to the client product owner, backend developer and QA engineer to understand how you will work together.",
+                  "Attend the 9:30 ET daily stand-up with the client product owner.",
+                  "Review the bank's design system in Storybook and note the components that suit payment and account screens."
+                ]
+              },
+              {
+                "theme": "Components and testing",
+                "activities": [
+                  "Write or extend a Jest and React Testing Library component test for a payment or account screen.",
+                  "Review how Redux Toolkit state is used in the existing frontend code for payment and account screens."
+                ]
+              },
+              {
+                "theme": "End-to-end testing and first contributions",
+                "activities": [
+                  "Walk through the Playwright end-to-end suite with the QA engineer to see how payment flows are tested.",
+                  "Pick up a small piece of payment or account screen work agreed with your team.",
+                  "Note open questions from the week and raise them at the stand-up or with your team."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "security-basics",
+                "reason": "Covers passwords, MFA, device rules and phishing, which you need from the start when working on a project with sensitive banking data."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Explains what counts as personal data and what never leaves client systems, which matters when building screens that show account and payment information."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups, definition of done and code review, which shape your daily frontend work."
+              },
+              {
+                "docId": "atlas-architecture",
+                "reason": "Shows how the React front end connects through the Node BFF to core banking APIs, which the screens you build depend on."
+              }
+            ],
+            "missingInformation": [
+              "Your start date and time zone, needed to align the first week with the 9:30 ET stand-up.",
+              "Your prior experience with React, TypeScript and Playwright, which would show where this guide can go deeper.",
+              "The current sprint dates and the expected Phase 1 go-live date within Q2, so you can see where your first sprint falls.",
+              "Whether Phase 1 frontend work is already underway and which existing screens or components you will inherit."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2613,
+            "outputTokens": 3492
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 1748,
+        "access": 5713,
+        "guide": 11469,
+        "total": 13217
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank's own design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component tests and end-to-end tests for the screens built.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner",
+              "tech lead"
+            ],
+            "missingInformation": [
+              "Whether the frontend developer is expected to own any phase 2 savings or loan application screens",
+              "Whether the frontend developer is expected to work on the design system itself or only consume it",
+              "Expected level of ownership or leadership for a senior joiner, such as reviewing others' code or leading a screen area"
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1859,
+            "outputTokens": 249
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the frontend developer needs it to reach the client GitLab and UAT environment for building and testing payment and account screens."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Code lives in the client's GitLab, so the frontend developer needs access to the Atlas repositories to build the React/TypeScript screens and commit component and end-to-end tests."
+              },
+              {
+                "catalogueId": "atlas-uat",
+                "justification": "The frontend developer writes Playwright end-to-end tests for the screens built, which need a deployed client-like environment to run against; UAT is the non-production environment available for this."
+              },
+              {
+                "catalogueId": "atlas-client-email",
+                "justification": "The frontend developer attends the daily 9:30 ET stand-up with the client product owner, a key contact, so a client email account is needed for the client's meeting invitations and communication."
+              }
+            ],
+            "missingInformation": []
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2036,
+            "outputTokens": 973
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, where Northbridge Bank is replacing its customer-facing online banking website. As a senior Frontend Developer, you will focus on building account and payment screens in React and TypeScript against the bank's design system, and writing component and end-to-end tests for them. We are glad to have your experience on the team.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to understand the React front end, the Node backend-for-frontend and the environments.",
+                  "Read the Security basics for project work document, including device rules and how to report incidents.",
+                  "Read the Data protection document to understand what counts as personal data and where it may be stored."
+                ]
+              },
+              {
+                "theme": "Meeting the team and learning ways of working",
+                "activities": [
+                  "Read the Ways of working on delivery teams document covering sprints, stand-ups, definition of done and code review.",
+                  "Meet the tech lead to discuss your role, your first tasks and how you will be supported.",
+                  "Attend the 9:30 ET daily stand-up with the client product owner to see how the team runs."
+                ]
+              },
+              {
+                "theme": "Getting into the codebase and design system",
+                "activities": [
+                  "Explore the bank's design system components in Storybook to see what the account and payment screens are built from.",
+                  "Review the existing Jest and React Testing Library tests to learn the team's testing conventions.",
+                  "Agree with the tech lead which screen or component you will start on first."
+                ]
+              },
+              {
+                "theme": "First hands-on work",
+                "activities": [
+                  "Build or extend a small account or payment screen component against the design system, with guidance from the tech lead.",
+                  "Write component tests with Jest and React Testing Library for the work you have started.",
+                  "Take part in the stand-up and raise any blockers you have."
+                ]
+              },
+              {
+                "theme": "End-to-end testing and feedback",
+                "activities": [
+                  "Look at the Playwright end-to-end suite and how the QA engineers structure their tests.",
+                  "Add or update one end-to-end test for the screen you are building, agreed with the team.",
+                  "Ask for a code review on your changes, following the team's code review process."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "atlas-architecture",
+                "reason": "As a frontend developer you build against the React front end and the Node backend-for-frontend, so this overview explains how your work fits into the wider system and release flow."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Your screens will move through two-week sprints, daily stand-ups and code review, so this document shows how the team delivers and how to ask for help."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "The bank's production data is highly sensitive, and the screens you build display account and payment information, so you need to know how client and personal data must be handled."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Working on a banking project requires following device, password and MFA rules, and knowing how to report phishing or other incidents you encounter while building screens."
+              }
+            ],
+            "missingInformation": [
+              "Which phase 1 account overview or payment screens you will be assigned first, and whether they are already in progress.",
+              "The current sprint backlog and the start date of the current sprint, so that your first tasks can be matched to planned work."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2632,
+            "outputTokens": 2378
+          }
+        }
+      }
+    },
+    {
+      "scenario": "atlas-frontend",
+      "ms": {
+        "role": 3841,
+        "access": 4389,
+        "guide": 13531,
+        "total": 17372
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [
+              "React 18",
+              "TypeScript",
+              "Redux Toolkit",
+              "Storybook (bank design system)",
+              "Jest",
+              "React Testing Library",
+              "Playwright"
+            ],
+            "responsibilities": [
+              {
+                "description": "Build payment and account screens against the bank's design system.",
+                "source": "brief"
+              },
+              {
+                "description": "Write component tests and end-to-end tests for the screens you build.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "client product owner",
+              "tech lead"
+            ],
+            "missingInformation": [
+              "The brief does not say which payment and account screens this joiner will own or which phase-1 stories they will take first.",
+              "The brief does not say whether a senior frontend developer is expected to lead design decisions, review others' code, or mentor juniors."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1859,
+            "outputTokens": 730
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "atlas-client-vpn",
+                "justification": "Client systems are only reachable over the client VPN, so the developer needs it to reach the client GitLab and any client environments for daily frontend work."
+              },
+              {
+                "catalogueId": "atlas-gitlab",
+                "justification": "Code lives in the client's GitLab, so the frontend developer needs access to the Atlas repositories to build payment and account screens and write component and end-to-end tests."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether frontend developers run Playwright end-to-end tests against the UAT environment or only QA does, so UAT access is not granted."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2014,
+            "outputTokens": 775
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Atlas, the new online banking web experience for Northbridge Bank. As a senior Frontend Developer, you will build payment and account screens in React and TypeScript against the bank's design system, with component and end-to-end tests for the screens you build.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Atlas architecture overview to understand the front end, the Node BFF, core banking APIs and the release flow.",
+                  "Read Security basics for project work, covering passwords, MFA, device rules and how to report incidents.",
+                  "Introduce yourself to your tech lead and agree a time to talk through the first week.",
+                  "Read Ways of working on delivery teams to learn about sprints, stand-ups, definition of done and code review."
+                ]
+              },
+              {
+                "theme": "Reading the data rules and preparing your tools",
+                "activities": [
+                  "Read Data protection: handling client and personal data, paying attention to what must never leave client systems.",
+                  "Prepare your local tooling for React 18, TypeScript, Jest and React Testing Library, without relying on client systems.",
+                  "Note the questions you want to ask your tech lead about the phase-1 screens and how the team reviews code."
+                ]
+              },
+              {
+                "theme": "Exploring the design system and codebase",
+                "activities": [
+                  "Explore the bank's design system components and their Storybook stories to see how screens are composed.",
+                  "Walk through the existing React and Redux Toolkit code structure with a colleague or your tech lead.",
+                  "Read through an existing component test to see the team's conventions for Jest and React Testing Library."
+                ]
+              },
+              {
+                "theme": "First hands-on component work",
+                "activities": [
+                  "Write or update a small component test with React Testing Library, following the team's conventions.",
+                  "Pick up a small, agreed task on a payment or account screen with your tech lead.",
+                  "Review how the team applies the definition of done to a story before you submit your change for code review."
+                ]
+              },
+              {
+                "theme": "Testing and first review",
+                "activities": [
+                  "Review how end-to-end tests are structured in the Playwright suite and identify the screen flows you will cover.",
+                  "Agree with your tech lead how you will take on screen ownership and what review responsibilities you should expect.",
+                  "Summarise what you learned this week and list open questions for your next planning conversation."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "security-basics",
+                "reason": "As a frontend developer working on client banking screens, you need the device, MFA and phishing rules that apply to all project work."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Payment and account screens handle sensitive customer data, so you need to know what personal data is and where it may be stored."
+              },
+              {
+                "docId": "atlas-architecture",
+                "reason": "Building screens for the React front end requires understanding how it connects to the Node BFF and core banking APIs and how releases flow."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Your work will follow two-week sprints, daily stand-ups and code review, and this guide explains the team's definition of done."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not name the tech lead or the client product owner, so introductions and the first meetings cannot be confirmed.",
+              "The brief does not say where the design system documentation or Storybook is hosted for you to explore.",
+              "The brief does not say what time zone you are working in relative to the 9:30 ET daily stand-up.",
+              "The brief does not say how code review is assigned between frontend developers on the team."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2610,
+            "outputTokens": 2609
+          }
+        }
+      }
+    },
+    {
+      "scenario": "orion-ba",
+      "ms": {
+        "role": 3378,
+        "access": 4471,
+        "guide": 12441,
+        "total": 15819
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gather requirements for the project.",
+                "source": "role_description"
+              },
+              {
+                "description": "Write user stories.",
+                "source": "role_description"
+              }
+            ],
+            "keyContacts": [],
+            "missingInformation": [
+              "The brief does not describe Business Analyst responsibilities on Project Orion; the brief notes these have not been written up yet.",
+              "The brief does not name tools or technologies used by the Business Analyst role.",
+              "The brief does not identify which client stakeholders or team roles the Business Analyst should meet first.",
+              "The brief does not state which features or areas of the app the Business Analyst is expected to cover."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1712,
+            "outputTokens": 598
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [],
+            "missingInformation": [
+              "The brief does not say whether the Business Analyst needs to review Firebase analytics or test on devices to inform requirements, so no catalogue access is recommended for those tools."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1786,
+            "outputTokens": 385
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Orion, the new mobile app that Harbor Mutual Insurance is building so policyholders can view policies, file claims with photos and track claim status. As Business Analyst, your focus will be gathering requirements and writing user stories for these areas, working with the team and client stakeholders. Days one and two are for setup, reading and getting to know the team, and hands-on requirements work starts on day three.",
+            "firstWeekPlan": [
+              {
+                "theme": "Setup and orientation",
+                "activities": [
+                  "Complete your equipment and account setup, and ask your manager who to contact if anything is missing.",
+                  "Read the Project Orion brief to understand the client goal and the planned first release.",
+                  "Read the Security basics document and note how to report an incident."
+                ]
+              },
+              {
+                "theme": "Reading and getting to know the team",
+                "activities": [
+                  "Read the Data protection document, paying attention to what counts as personal data.",
+                  "Read the Ways of working document to learn about sprints, stand-ups and how to ask for help.",
+                  "Ask your manager to confirm who you should meet first on the team and arrange those introductions."
+                ]
+              },
+              {
+                "theme": "Requirements groundwork",
+                "activities": [
+                  "Summarise the brief's three core capabilities: viewing policies, filing claims with photos and tracking claim status.",
+                  "List open questions about each capability to bring to the team.",
+                  "Review the Orion mobile release document to understand how releases reach TestFlight and Play internal testing."
+                ]
+              },
+              {
+                "theme": "First requirements draft",
+                "activities": [
+                  "Draft a first set of requirement notes for policy viewing based on the brief.",
+                  "Draft two or three user stories for claim filing, including the photo step, and note assumptions to confirm.",
+                  "Share your draft questions with your manager or team lead for review."
+                ]
+              },
+              {
+                "theme": "Stories and stakeholder questions",
+                "activities": [
+                  "Refine your user stories for policy viewing and claim filing based on feedback.",
+                  "Draft user stories for claim status tracking and mark which items need stakeholder confirmation.",
+                  "Prepare a short list of questions for the client stakeholders once the team confirms who they are."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "As a Business Analyst writing user stories for two-week sprints, you need to know how sprints, definition of done and the demo to the client fit together."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Requirements for claims with photos and policy details involve personal data, so you need to know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "You will handle requirement documents and client information, so you need the device rules, phishing guidance and incident reporting steps."
+              },
+              {
+                "docId": "orion-mobile-release",
+                "reason": "Your stories feed into releases that go through TestFlight and Play internal testing, so understanding the release process helps you write realistic acceptance criteria."
+              }
+            ],
+            "missingInformation": [
+              "The name of your line manager or onboarding contact is not given, so it is unclear who to ask about setup and introductions.",
+              "The current sprint number and the date of the next client demo are not stated, so it is unclear where the first requirements should fit in the sprint plan.",
+              "The brief does not say whether a product owner or lead BA already holds a requirements backlog you should review before drafting new stories."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2410,
+            "outputTokens": 2164
+          }
+        }
+      }
+    },
+    {
+      "scenario": "orion-ba",
+      "ms": {
+        "role": 3868,
+        "access": 5751,
+        "guide": 13887,
+        "total": 17755
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gathers requirements for the Orion mobile app.",
+                "source": "role_description"
+              },
+              {
+                "description": "Writes user stories for the Orion mobile app.",
+                "source": "role_description"
+              }
+            ],
+            "keyContacts": [],
+            "missingInformation": [
+              "The brief does not state Business Analyst responsibilities on Orion; the brief only covers mobile developer work.",
+              "The brief does not name team roles or stakeholders the Business Analyst should meet first.",
+              "The brief does not state which tools, if any, the Business Analyst uses on Orion."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1712,
+            "outputTokens": 643
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [],
+            "missingInformation": [
+              "Whether the Business Analyst needs to view Firebase analytics or observe client sign-in flows on Orion, which would decide access to orion-firebase or orion-client-sso; the brief and role description show no such need."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1768,
+            "outputTokens": 589
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Orion, where Harbor Mutual Insurance is building a mobile app that lets policyholders view policies, file claims with photos and track claim status. As a Business Analyst, your focus will be gathering requirements and writing user stories for the app while working with stakeholders.",
+            "firstWeekPlan": [
+              {
+                "theme": "Welcome and workstation setup",
+                "activities": [
+                  "Read the Project Orion brief from start to finish and note questions about the app scope.",
+                  "Set up your workstation as instructed by your line manager.",
+                  "Ask your line manager who your onboarding contact is and which team members you should meet first.",
+                  "Confirm with your line manager which requirements and story work you own on Orion."
+                ]
+              },
+              {
+                "theme": "Security, data handling and team rules",
+                "activities": [
+                  "Read the Security basics document and note the device, password and MFA rules.",
+                  "Read the Data protection document, focusing on what counts as personal data in policy and claim information.",
+                  "Read the Ways of working document to understand sprints, stand-ups and how to ask for help."
+                ]
+              },
+              {
+                "theme": "Requirements foundations",
+                "activities": [
+                  "Review the brief's goal and list the policy, claim and claim-status needs it describes.",
+                  "Draft a list of open scope questions to take into stakeholder discussions.",
+                  "Learn the user story format and definition of done described in the Ways of working document."
+                ]
+              },
+              {
+                "theme": "First draft stories",
+                "activities": [
+                  "Draft first user stories for viewing policies, based on the brief.",
+                  "Mark which parts of your draft need confirmation from stakeholders before they are final.",
+                  "Prepare questions for the team on photo upload and claim tracking expectations."
+                ]
+              },
+              {
+                "theme": "Review and sprint readiness",
+                "activities": [
+                  "Review your draft stories and open questions with your line manager or a team member.",
+                  "Read the Orion mobile release document to understand how stories reach TestFlight and Play internal testing.",
+                  "Summarise your week and agree your priorities for the next sprint with your line manager."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "data-protection",
+                "reason": "Orion handles policyholder policy and claim information, including claim photos, so you need to know what counts as personal data when writing requirements and stories."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "As a Business Analyst working in two-week sprints with a client demo every second Friday, you need to understand sprints, definition of done and how to ask for help."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "You will work with stakeholders and project information, so the device, MFA and phishing rules and how to report incidents apply to your daily work."
+              },
+              {
+                "docId": "orion-mobile-release",
+                "reason": "Your requirements and stories feed into the TestFlight and Play internal testing releases, so understanding the release process helps you write stories that fit how the app ships."
+              }
+            ],
+            "missingInformation": [
+              "The name of the joiner's line manager and onboarding contact.",
+              "The existing requirements, user stories or backlog for the Orion app, if any have already been written.",
+              "The schedule or names of client stakeholders the Business Analyst will meet in the first weeks."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2392,
+            "outputTokens": 2906
+          }
+        }
+      }
+    },
+    {
+      "scenario": "orion-ba",
+      "ms": {
+        "role": 3912,
+        "access": 4393,
+        "guide": 14378,
+        "total": 18290
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gathers requirements for the Harbor Mutual policyholder app.",
+                "source": "role_description"
+              },
+              {
+                "description": "Writes user stories for the app's features.",
+                "source": "role_description"
+              }
+            ],
+            "keyContacts": [],
+            "missingInformation": [
+              "Responsibilities for the Business Analyst role on Project Orion are not written in the brief, so the listed duties come from the general role description.",
+              "The brief does not name which team roles or client stakeholders the Business Analyst should meet first.",
+              "The brief does not state any tools or artifacts the Business Analyst uses, such as requirements or backlog tools."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1712,
+            "outputTokens": 689
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [],
+            "missingInformation": [
+              "The brief does not say whether the Business Analyst needs Firebase analytics data to inform requirements or prioritise stories.",
+              "The brief does not say whether the Business Analyst must test policyholder flows or review builds, which would affect whether client SSO or test-build access is needed.",
+              "The brief does not say whether the Business Analyst needs to read or write code, repositories or documentation stored in GitHub."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1788,
+            "outputTokens": 589
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Orion, where a small team is building a mobile app for Harbor Mutual Insurance so policyholders can view policies, file claims with photos and track claim status. As Business Analyst, your focus will be on gathering requirements and writing user stories for the app's features. This guide will help you settle in and start contributing during your first week.",
+            "firstWeekPlan": [
+              {
+                "theme": "Settling in and reading the brief",
+                "activities": [
+                  "Read the Project Orion brief to understand the client goal and the planned release in about four months.",
+                  "Read the Business Analyst role description and note any questions for your manager.",
+                  "Read the ways-of-working guide to learn how sprints, stand-ups and demos run.",
+                  "Ask your manager which team members and client stakeholders you should meet first."
+                ]
+              },
+              {
+                "theme": "Reading up on security, data and release",
+                "activities": [
+                  "Read the security basics guide on passwords, MFA, device rules and reporting incidents.",
+                  "Read the data protection guide on what counts as personal data and where it may be stored.",
+                  "Read the Orion mobile release guide to see how builds reach TestFlight and Play internal testing.",
+                  "Agree with your manager which introductions are planned for the coming days."
+                ]
+              },
+              {
+                "theme": "First review of the policyholder app scope",
+                "activities": [
+                  "Review the three policyholder features in the brief: viewing policies, filing claims with photos and tracking claim status.",
+                  "List open questions about each feature to raise with your manager or the team.",
+                  "Ask the team which tools they use for requirements and backlog items."
+                ]
+              },
+              {
+                "theme": "Drafting early requirements",
+                "activities": [
+                  "Draft first requirement notes for the claim filing flow, including photo upload.",
+                  "Write one or two draft user stories for policy viewing, following the team's definition of done.",
+                  "Review your draft notes with your manager before sharing them more widely."
+                ]
+              },
+              {
+                "theme": "Reviewing drafts and planning next steps",
+                "activities": [
+                  "Check your draft notes and stories against the data protection guide, especially for policyholder data in claims and photos.",
+                  "Review your open questions and agree which ones to raise at the next team or stakeholder contact.",
+                  "Plan your second week with your manager, including which sprint events you will attend."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups and the definition of done, which shape how you write and hand over user stories."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Policyholder claims and photos are personal data, so you need to know what may be stored and shared when you write requirements."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Applies to all project work, including how you handle documents and devices as a Business Analyst."
+              },
+              {
+                "docId": "orion-mobile-release",
+                "reason": "Shows how builds reach TestFlight and Play internal testing, so your stories fit the release path."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not describe the detailed policy and claim requirements, so this plan stays at the level of the three named features.",
+              "The brief does not say how Business Analyst work connects with the mobile developers' sprint work."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2412,
+            "outputTokens": 3066
+          }
+        }
+      }
+    },
+    {
+      "scenario": "orion-ba",
+      "ms": {
+        "role": 4672,
+        "access": 3548,
+        "guide": 17222,
+        "total": 21894
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gathers requirements.",
+                "source": "role_description"
+              },
+              {
+                "description": "Writes user stories.",
+                "source": "role_description"
+              }
+            ],
+            "keyContacts": [],
+            "missingInformation": [
+              "Responsibilities for the Business Analyst role on Project Orion are not written up in the brief.",
+              "Team roles the Business Analyst should meet first, including client stakeholder roles, are not stated.",
+              "Tools or artefacts the Business Analyst uses on this project are not stated."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1712,
+            "outputTokens": 827
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [],
+            "missingInformation": [
+              "Whether the Business Analyst needs to review Firebase analytics data to inform requirements is not stated.",
+              "Whether the Business Analyst will verify builds or run acceptance testing on devices, which would need device lab access, is not stated."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1747,
+            "outputTokens": 547
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Orion, a mobile app for Harbor Mutual Insurance that lets policyholders view policies, file claims with photos and track claim status. As a Business Analyst, your focus will be gathering requirements and writing user stories with stakeholders, and this guide will help you settle in during your first week.",
+            "firstWeekPlan": [
+              {
+                "theme": "Setup and orientation",
+                "activities": [
+                  "Read the Project Orion brief to understand the client, the goal and the planned release timing.",
+                  "Read the Security basics document and note the device and password rules you need to follow.",
+                  "Ask your manager who on the Orion team you should meet first, since team roles are not yet listed in the brief.",
+                  "Set up your workstation as your team directs, without using project or client systems yet."
+                ]
+              },
+              {
+                "theme": "Reading and getting to know the team",
+                "activities": [
+                  "Read the Ways of working document to learn how sprints, stand-ups and the sprint demo work on this team.",
+                  "Read the Data protection document so you know what counts as personal data before you handle any policyholder information.",
+                  "Skim the Orion mobile release document to understand how builds reach TestFlight and Google Play internal testing.",
+                  "Arrange short introductions with the people your manager names, and write down questions for your first week."
+                ]
+              },
+              {
+                "theme": "First hands-on review of the brief",
+                "activities": [
+                  "Review the three goals in the brief: viewing policies, filing claims with photos and tracking claim status.",
+                  "Note the questions you have about each goal, such as what information a policyholder needs to see.",
+                  "Check your notes with your manager and agree which questions to take to the client stakeholders.",
+                  "Look at how the mobile release process may affect the requirements you are gathering."
+                ]
+              },
+              {
+                "theme": "Drafting requirements",
+                "activities": [
+                  "Draft a first set of questions for policy viewing, claim filing and claim status tracking.",
+                  "Discuss with your manager which stakeholders should review the questions and how to reach them.",
+                  "Draft one or two user stories for the claim filing flow, marked as drafts for review.",
+                  "Confirm with your manager how drafts should be stored and shared with the team."
+                ]
+              },
+              {
+                "theme": "Review and feedback",
+                "activities": [
+                  "Walk through your draft questions and stories with your manager or a colleague for feedback.",
+                  "Update your drafts based on the feedback and note any open points that need client input.",
+                  "Check how your work fits the sprint cycle and the next client demo.",
+                  "Write down what you learned this week and what you need help with next week."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "security-basics",
+                "reason": "As a Business Analyst you will handle client information and stakeholder communication, so knowing the device rules and how to report incidents matters from day one."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Requirements for a policyholder app involve personal and claim data, so you need to know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Your user stories and requirements will feed into two-week sprints and the fortnightly client demo, so you need to know how the team runs its cycle."
+              },
+              {
+                "docId": "orion-mobile-release",
+                "reason": "Knowing how builds reach TestFlight and Google Play internal testing helps you write requirements that fit the release process and the store constraints."
+              }
+            ],
+            "missingInformation": [
+              "Your prior experience with requirements gathering or user stories on mobile or consumer products, which would help tailor how much detail this guide gives on those topics."
+            ]
+          },
+          "attempts": 2,
+          "usage": {
+            "inputTokens": 5892,
+            "outputTokens": 3738
+          }
+        }
+      }
+    },
+    {
+      "scenario": "orion-ba",
+      "ms": {
+        "role": 3426,
+        "access": 3173,
+        "guide": 12224,
+        "total": 15650
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gathers requirements.",
+                "source": "role_description"
+              },
+              {
+                "description": "Writes user stories.",
+                "source": "role_description"
+              }
+            ],
+            "keyContacts": [],
+            "missingInformation": [
+              "Responsibilities for the Business Analyst role on Project Orion are not written up in the brief.",
+              "The brief does not name the client stakeholders or team roles the Business Analyst should work with.",
+              "The brief does not state any tools or artefacts the Business Analyst uses, such as requirements or backlog tools."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1712,
+            "outputTokens": 587
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [],
+            "missingInformation": [
+              "Whether the Business Analyst needs read-only analytics access in Firebase to inform requirements, which the brief does not say.",
+              "Whether the Business Analyst needs to read code or review pull requests in GitHub, or to check builds on test devices for acceptance, which the brief does not say."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1755,
+            "outputTokens": 493
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Orion, where Harbor Mutual Insurance is building a mobile app that lets policyholders view policies, file claims with photos and track claim status. As a Business Analyst, your focus will be on understanding what policyholders and the client need and turning that into clear requirements and user stories for the team. This first week is mostly about getting oriented, reading the brief and meeting the team.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Project Orion brief from start to finish, noting the goal, the technology and the first release timeline.",
+                  "Read the Ways of Working document to understand sprints, stand-ups and how the team asks for help.",
+                  "Introduce yourself to the team and ask who to go to with questions during your first weeks."
+                ]
+              },
+              {
+                "theme": "Principles and team context",
+                "activities": [
+                  "Read the Data Protection document to understand what counts as personal data in the policyholder and claims context.",
+                  "Read the Security Basics document, including how to report an incident.",
+                  "Write down questions about the Business Analyst role for your manager or team lead."
+                ]
+              },
+              {
+                "theme": "First look at the product",
+                "activities": [
+                  "Review the brief's sections on viewing policies, filing claims with photos and tracking claim status.",
+                  "Draft a short list of open questions about these features that you would want to clarify with the team.",
+                  "Ask a team member to walk you through how the current backlog is organised, if one is available to you."
+                ]
+              },
+              {
+                "theme": "Observing delivery rhythm",
+                "activities": [
+                  "Attend a team stand-up as an observer to see how work is discussed day to day.",
+                  "Look at how the team plans two-week sprints and what the definition of done covers.",
+                  "Note any terms from the brief or team conversations that you need to look up or confirm."
+                ]
+              },
+              {
+                "theme": "Client demo and release context",
+                "activities": [
+                  "Learn how the fortnightly client demo is prepared and who usually takes part in it.",
+                  "Read the Orion Mobile Release document to understand how builds reach TestFlight and Google Play testing.",
+                  "Summarise your first-week learning and agree with your lead what to focus on in week two."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains the sprint cadence, stand-ups and definition of done that you will work within when turning requirements into user stories."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Policyholder and claims data, including photos, is personal data, so you need to know how it may be handled when writing requirements."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers the device and phishing rules that apply to everyone on the project, including anyone who reviews client material."
+              },
+              {
+                "docId": "orion-mobile-release",
+                "reason": "Gives you context on how features reach testers and the app stores, which helps when setting acceptance criteria for releases."
+              }
+            ],
+            "missingInformation": [
+              "The specific Orion features or backlog items you will pick up first, so the plan can point to real work.",
+              "The name of the person who will manage your onboarding and be your first point of contact."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2379,
+            "outputTokens": 2105
+          }
+        }
+      }
+    },
+    {
+      "scenario": "nova-ba",
+      "ms": {
+        "role": 4853,
+        "access": 5442,
+        "guide": 13577,
+        "total": 18431
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gather feedback from internal users of Nova.",
+                "source": "brief"
+              },
+              {
+                "description": "Maintain the Nova backlog.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "tech lead"
+            ],
+            "missingInformation": [
+              "The brief does not state which tools, if any, business analysts use on Nova.",
+              "The brief does not name the internal stakeholders or user groups the business analyst works with.",
+              "The brief does not say what a junior business analyst is expected to own in their first weeks."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1667,
+            "outputTokens": 788
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [],
+            "missingInformation": [
+              "The brief does not say whether business analysts need to use the Nova staging environment to review features or walk internal users through them when gathering feedback. Confirm whether a BA needs staging access before any is granted."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1635,
+            "outputTokens": 465
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Nova, an internal tool that helps delivery teams track demo environments and their owners. In your Business Analyst role you will focus on gathering feedback from internal users and keeping the backlog up to date, working closely with the tech lead.",
+            "firstWeekPlan": [
+              {
+                "theme": "Settling in and reading the brief",
+                "activities": [
+                  "Read the Project Nova brief to understand what the tool does and why it exists.",
+                  "Read the Ways of Working document to learn about sprints, stand-ups and how to ask for help.",
+                  "Introduce yourself to the tech lead, who is your main contact on Nova.",
+                  "Join the 10:00 ET stand-up to see how the team works day to day."
+                ]
+              },
+              {
+                "theme": "Security basics and getting oriented",
+                "activities": [
+                  "Read the Security Basics document, paying attention to device rules and how to report incidents.",
+                  "Read the Data Protection document to understand what counts as personal data in user feedback.",
+                  "Get familiar with the team chat and how async updates are posted.",
+                  "Ask the tech lead which tools, if any, business analysts use on Nova and set up anything you are told to."
+                ]
+              },
+              {
+                "theme": "Looking at the backlog",
+                "activities": [
+                  "Read through the current Nova backlog to see what has already been raised.",
+                  "Note how existing backlog items are written and what details they include.",
+                  "Ask the tech lead to walk you through any items that are unclear."
+                ]
+              },
+              {
+                "theme": "Understanding user feedback",
+                "activities": [
+                  "Review any feedback from internal users that is available to you, keeping personal data out of your notes.",
+                  "Practise turning one backlog item into a short user story and check it with the tech lead.",
+                  "Write down questions about which internal users or groups the feedback comes from."
+                ]
+              },
+              {
+                "theme": "Reflecting and planning the next steps",
+                "activities": [
+                  "Review the week with the tech lead and go over the questions you have collected.",
+                  "Summarise what you learned about the backlog and user feedback in a short note for your own reference.",
+                  "Agree with the tech lead what you should focus on in your second week."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "Business analysts on Nova maintain the backlog within sprints, so you need to know how sprints, stand-ups and definition of done work on this team."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Feedback from internal users may include personal data, and you need to know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "You will use team chat and project tools in your daily work, so the device rules, MFA and phishing guidance apply to you from the start."
+              },
+              {
+                "docId": "nova-dev-guide",
+                "reason": "It explains what Nova is built on and how the tool is structured, which helps you write clear user stories and understand what users are asking for."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether a junior business analyst on Nova is expected to use the developer guide or the code repository in their role.",
+              "The joiner's start date and any scheduled onboarding sessions are not provided, so this plan assumes a standard five-day working week."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2335,
+            "outputTokens": 2478
+          }
+        }
+      }
+    },
+    {
+      "scenario": "nova-ba",
+      "ms": {
+        "role": 4236,
+        "access": 6553,
+        "guide": 11635,
+        "total": 15871
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gather feedback from internal users of Nova.",
+                "source": "brief"
+              },
+              {
+                "description": "Maintain the Nova backlog.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "tech lead"
+            ],
+            "missingInformation": [
+              "The brief does not name the tools used for backlog maintenance or requirements work.",
+              "The brief does not say which internal user groups or stakeholders the business analyst works with.",
+              "The brief does not describe what is expected of a junior business analyst in their first weeks."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1667,
+            "outputTokens": 692
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "nova-staging",
+                "justification": "Lets the BA use the live Nova tool as internal users do, so they can review features against user stories and give informed feedback while maintaining the backlog."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not state whether business analysts need to use the Nova staging app directly or only receive feedback from users, so the staging recommendation rests on an inferred need."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1636,
+            "outputTokens": 611
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Nova, the internal tool that helps delivery teams track demo environments and their owners. As a junior Business Analyst, your focus will be gathering feedback from internal users and helping maintain the Nova backlog, working alongside the tech lead.",
+            "firstWeekPlan": [
+              {
+                "theme": "Welcome and orientation",
+                "activities": [
+                  "Read the Project Nova brief to understand the goal and how the team works.",
+                  "Read the Ways of working document to learn about sprints, stand-ups and asking for help.",
+                  "Observe the team stand-up at 10:00 ET and note how async updates are shared in team chat.",
+                  "Introduce yourself to the tech lead and ask how they would like you to get started."
+                ]
+              },
+              {
+                "theme": "Security and data reading",
+                "activities": [
+                  "Read the Security basics document, including how to report an incident.",
+                  "Read the Data protection document to understand what counts as personal data.",
+                  "Skim the Nova developer guide so you know what the setup and repository layout involve.",
+                  "Write down questions about the backlog and internal user feedback to take to the tech lead."
+                ]
+              },
+              {
+                "theme": "Getting into the backlog",
+                "activities": [
+                  "Walk through the current Nova backlog with the tech lead to see how items are written and prioritised.",
+                  "Review a few existing user stories and note what makes them clear and complete.",
+                  "Read through recent feedback notes from internal users, if available, to understand the common themes."
+                ]
+              },
+              {
+                "theme": "Hands-on backlog work",
+                "activities": [
+                  "Draft or refine one user story from the backlog, checking it with the tech lead.",
+                  "Summarise a set of internal user feedback points into clear, actionable items.",
+                  "Ask the tech lead to review your draft and note any changes for next time."
+                ]
+              },
+              {
+                "theme": "Reflect and plan next steps",
+                "activities": [
+                  "Review what you learned this week and list any open questions.",
+                  "Agree with the tech lead which backlog items you will pick up in the next sprint.",
+                  "Share a short update in team chat on what you completed this week and what is next."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "As a BA on a one-week sprint team, you will take part in stand-ups, sprint planning and definition of done discussions, and this document explains how the team works."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Internal user feedback and backlog items may include personal data, so you need to know what counts as personal data and how to handle it."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "You will handle feedback and project information day to day, so knowing the device rules, phishing risks and how to report incidents matters for your role."
+              },
+              {
+                "docId": "nova-dev-guide",
+                "reason": "Understanding Nova's repository layout and conventions will help you write clearer user stories and understand what the tech lead and developers are building."
+              }
+            ],
+            "missingInformation": [
+              "The name and contact details of the tech lead are not provided, so the guide can only refer to them by role.",
+              "The brief does not say whether there is an existing list of internal user feedback or where it is kept.",
+              "The brief does not say how long the joiner has been in a Business Analyst role or what related experience they bring."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2336,
+            "outputTokens": 2091
+          }
+        }
+      }
+    },
+    {
+      "scenario": "nova-ba",
+      "ms": {
+        "role": 3741,
+        "access": 3284,
+        "guide": 13321,
+        "total": 17062
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gather feedback from internal users of Nova.",
+                "source": "brief"
+              },
+              {
+                "description": "Maintain the Nova product backlog.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "tech lead"
+            ],
+            "missingInformation": [
+              "Tools used to maintain the backlog and write user stories are not stated.",
+              "The internal user groups and stakeholders this business analyst will work with are not named.",
+              "The scope a junior business analyst is expected to own, as opposed to a more senior analyst, is not stated."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1667,
+            "outputTokens": 698
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "nova-staging",
+                "justification": "Business analysts gather feedback from internal Nova users and maintain the backlog, so they need to use the staging environment to see the features users are reporting on."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not say whether this business analyst needs to read code or pull requests, which would determine whether GitHub organisation access is needed."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1641,
+            "outputTokens": 512
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Nova, an internal tool that helps delivery teams track demo environments and their owners. As a junior Business Analyst, your focus will be gathering feedback from internal users and helping maintain the product backlog. This first week is designed to help you settle in, understand how the team works, and start on that work.",
+            "firstWeekPlan": [
+              {
+                "theme": "Welcome and orientation",
+                "activities": [
+                  "Read the Nova project brief to understand the project goal and the technology the team uses.",
+                  "Read the Ways of working document to learn how sprints, stand-ups and asking for help work on the team.",
+                  "Attend the 10:00 ET stand-up to see how the team shares daily updates."
+                ]
+              },
+              {
+                "theme": "Security, data and meeting people",
+                "activities": [
+                  "Read the Security basics document to learn the device rules and how to report incidents.",
+                  "Read the Data protection document to understand what counts as personal data before you handle any user feedback.",
+                  "Introduce yourself to the tech lead, your key contact, and ask how business analysts usually work with the team."
+                ]
+              },
+              {
+                "theme": "Learning the backlog",
+                "activities": [
+                  "Review existing Nova backlog items with the tech lead to see how items and user stories are written.",
+                  "Note questions about wording, priorities or missing detail as you read through the backlog items."
+                ]
+              },
+              {
+                "theme": "Understanding users and writing stories",
+                "activities": [
+                  "Choose one existing backlog item and draft a user story for it in the team's usual format.",
+                  "Review your draft with the tech lead and note what you would change next time."
+                ]
+              },
+              {
+                "theme": "Reflecting and planning next steps",
+                "activities": [
+                  "Summarise what you learned this week and list open questions for the tech lead.",
+                  "Share your first observations in the team chat and agree on what you will focus on next week."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains the one-week sprints, stand-ups and how to ask for help, which you will use from your first working week with the team."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Nova collects feedback from internal users, so you need to know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers passwords, MFA, device rules and phishing, which matter when you handle user feedback and team tools."
+              },
+              {
+                "docId": "nova-dev-guide",
+                "reason": "Explains how Nova is built and deployed to staging, which helps you write user stories that the developers can act on. It is background rather than a core task for your role."
+              }
+            ],
+            "missingInformation": [
+              "The names of the tech lead and the other team members are not provided.",
+              "Your prior experience as a business analyst or with internal tools is not stated.",
+              "The specific backlog items or user feedback areas assigned to you for the first week are not stated."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2341,
+            "outputTokens": 2605
+          }
+        }
+      }
+    },
+    {
+      "scenario": "nova-ba",
+      "ms": {
+        "role": 4620,
+        "access": 3854,
+        "guide": 11230,
+        "total": 15850
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gather feedback from internal users on Nova.",
+                "source": "brief"
+              },
+              {
+                "description": "Maintain the Nova backlog.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [
+              "tech lead"
+            ],
+            "missingInformation": [
+              "Tool or system used to maintain the backlog",
+              "Named stakeholder groups the business analyst works with beyond internal users",
+              "Which requirement and user story tasks a junior business analyst owns versus what needs review"
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1667,
+            "outputTokens": 868
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [],
+            "missingInformation": [
+              "Whether the business analyst needs to use the Nova staging environment directly, for example to review features or reproduce user feedback, rather than relying on the tech lead or demos"
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1623,
+            "outputTokens": 612
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Nova, an internal tool that helps delivery teams track demo environments and their owners. As a junior Business Analyst, your focus will be gathering feedback from internal users and helping maintain the backlog. This first week is about getting oriented, reading the key documents and learning the team's rhythm before hands-on work begins on day 3.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Project Nova brief to understand the tool's goal and who uses it.",
+                  "Read the security basics document and the data protection document.",
+                  "Read the ways of working document to learn about sprints, stand-ups and asking for help."
+                ]
+              },
+              {
+                "theme": "Meeting the team",
+                "activities": [
+                  "Introduce yourself to the tech lead, your main contact on Nova.",
+                  "Read the Nova developer guide to get a picture of how the system is organised.",
+                  "Join the 10:00 ET stand-up to observe how the team works."
+                ]
+              },
+              {
+                "theme": "Understanding the backlog",
+                "activities": [
+                  "Review the current Nova backlog with the tech lead to see what items already exist.",
+                  "Read any recent feedback from internal users to spot common themes.",
+                  "Write down questions about the backlog and the feedback process for the tech lead."
+                ]
+              },
+              {
+                "theme": "Planning user feedback gathering",
+                "activities": [
+                  "Draft a few questions for internal users about how they use Nova.",
+                  "Review your draft questions with the tech lead before using them.",
+                  "Note any data in feedback that may be personal and check how to handle it."
+                ]
+              },
+              {
+                "theme": "Writing and reviewing user stories",
+                "activities": [
+                  "Draft one small user story based on feedback you have reviewed.",
+                  "Walk through your draft with the tech lead and note the feedback you receive.",
+                  "Update your notes with what you learned this week and what to focus on next."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "security-basics",
+                "reason": "Covers passwords, MFA, device rules and phishing, which matter when you handle internal user feedback and backlog information."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Explains what counts as personal data, which may appear in user feedback you gather for Nova."
+              },
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains sprints, stand-ups and how to ask for help, which shape your weekly backlog work on Nova."
+              },
+              {
+                "docId": "nova-dev-guide",
+                "reason": "Describes how Nova is built and deployed, helping you write user stories that fit the actual system."
+              }
+            ],
+            "missingInformation": [
+              "Name of the tech lead you will work with on Nova"
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2323,
+            "outputTokens": 2365
+          }
+        }
+      }
+    },
+    {
+      "scenario": "nova-ba",
+      "ms": {
+        "role": 4807,
+        "access": 5252,
+        "guide": 152521,
+        "total": 157328
+      },
+      "run": {
+        "role": {
+          "ok": true,
+          "data": {
+            "techStack": [],
+            "responsibilities": [
+              {
+                "description": "Gather feedback from internal users on Nova.",
+                "source": "brief"
+              },
+              {
+                "description": "Maintain the Nova product backlog.",
+                "source": "brief"
+              }
+            ],
+            "keyContacts": [],
+            "missingInformation": [
+              "The brief does not state which tools, if any, the Business Analyst uses on Nova.",
+              "The brief does not state which team roles the Business Analyst should meet first.",
+              "The brief does not state whether writing user stories and working with stakeholders are Business Analyst duties on Nova, although the role description lists them."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1667,
+            "outputTokens": 839
+          }
+        },
+        "access": {
+          "ok": true,
+          "data": {
+            "items": [
+              {
+                "catalogueId": "nova-staging",
+                "justification": "Business Analyst gathers feedback from internal users on Nova, which is the deployed app on staging, so they need to see and check the current features there."
+              }
+            ],
+            "missingInformation": [
+              "The brief does not confirm whether the Business Analyst needs to use the Nova staging environment directly or only through demos and tester access, so this item may be unnecessary."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 1642,
+            "outputTokens": 668
+          }
+        },
+        "guide": {
+          "ok": true,
+          "data": {
+            "summary": "Welcome to Project Nova, an internal tool that helps delivery teams track demo environments and their owners. As a junior Business Analyst, your first week focuses on understanding the product, gathering feedback from internal users and helping maintain the product backlog.",
+            "firstWeekPlan": [
+              {
+                "theme": "Orientation and reading",
+                "activities": [
+                  "Read the Project Nova brief to understand the tool's goal and who uses it.",
+                  "Read the Security basics document and note its guidance on passwords, MFA and device rules.",
+                  "Read the Ways of working document to learn about sprints, stand-ups and how to ask for help.",
+                  "Join the 10:00 ET stand-up to see how the team runs it."
+                ]
+              },
+              {
+                "theme": "Setup and meeting the team",
+                "activities": [
+                  "Complete any setup steps your tech lead gives you for the tools you will use.",
+                  "Read the Data protection document to learn what counts as personal data in user feedback.",
+                  "Introduce yourself to the team in team chat and ask who you should meet first."
+                ]
+              },
+              {
+                "theme": "Learning the backlog and the product",
+                "activities": [
+                  "Ask your tech lead to walk you through the Nova product backlog and how items are written.",
+                  "Read the Nova developer guide overview to understand how Nova is built and deployed.",
+                  "Review a sample of existing backlog items and note any that lack a clear user need."
+                ]
+              },
+              {
+                "theme": "Working with user feedback",
+                "activities": [
+                  "Review the feedback gathered from internal users so far and note recurring themes.",
+                  "Draft a short user story for one piece of feedback, following the team's format.",
+                  "Check your draft for personal data before sharing it outside the team."
+                ]
+              },
+              {
+                "theme": "Reviewing and reflecting",
+                "activities": [
+                  "Walk through your draft user story with your tech lead to check it is clear and testable.",
+                  "Update the backlog with your reviewed story, if the team agrees it is ready.",
+                  "Write a short summary of what you learned this week and the questions you want answered next week."
+                ]
+              }
+            ],
+            "recommendedDocs": [
+              {
+                "docId": "ways-of-working",
+                "reason": "Explains the sprints, stand-ups and backlog routines you will take part in every week as a Business Analyst on Nova."
+              },
+              {
+                "docId": "data-protection",
+                "reason": "Internal user feedback may include personal data, so you need to know what counts as personal data and where it may be stored."
+              },
+              {
+                "docId": "security-basics",
+                "reason": "Covers passwords, MFA, device rules and phishing, which apply to all of your day-to-day work on Nova."
+              },
+              {
+                "docId": "nova-dev-guide",
+                "reason": "Gives background on how Nova is built, which helps you write user stories that the tech team can estimate and deliver."
+              }
+            ],
+            "missingInformation": [
+              "The names of the Nova team members you will work with, including the tech lead, are not provided.",
+              "Your previous experience with business analysis work or with the tools Nova uses is not provided."
+            ]
+          },
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 2342,
+            "outputTokens": 3063
+          }
+        }
+      }
+    }
+  ]
+}
